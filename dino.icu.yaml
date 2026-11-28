@@ -342,6 +342,9 @@ catalyst: # U09G5KPFTSL
 - ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+chand: # roy.biswarup2012@gmail.com
+- type: CNAME
+  value: chand6464.github.io.
 channels: # an API for getting slack channels and their IDs
   ttl: 600
   type: CNAME
