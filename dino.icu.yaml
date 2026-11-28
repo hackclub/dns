@@ -1703,8 +1703,28 @@ xdvd: # U0A255XDA9H
   value: codeberg.page.
   octodns:
     lenient: true
+- type: MX
+  values:
+  - exchange: mail.protonmail.ch.
+    preference: 10
+  - exchange: mailsec.protonmail.ch.
+    preference: 20
 - type: TXT
-  value: protonmail-verification=dc267fc68edba6aee36cb91b84f4722fade1c6c0
+  values:
+  - protonmail-verification=dc267fc68edba6aee36cb91b84f4722fade1c6c0
+  - v=spf1 include:_spf.protonmail.ch ~all
+_dmarc.xdvd: # U0A255XDA9H
+- type: TXT
+  value: "v=DMARC1\\; p=quarantine"
+protonmail._domainkey.xdvd: # U0A255XDA9H
+- type: CNAME
+  value: protonmail.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
+protonmail2._domainkey.xdvd: # U0A255XDA9H
+- type: CNAME
+  value: protonmail2.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
+protonmail3._domainkey.xdvd: # U0A255XDA9H
+- type: CNAME
+  value: protonmail3.domainkey.dporjt5r46jrht7c6eckgsrfhmsng3en7g7iah4annqhtpdorjppq.domains.proton.ch.
 _git-pages-forge-allowlist.xdvd: # U0A255XDA9H
 - type: TXT
   value: "https://codeberg.org/xdvd/pages.git"
