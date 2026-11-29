@@ -802,10 +802,10 @@ itsjxnah: # itsjxnah.public@proton.me
 jackson: # jackson.coopernz@gmail.com
 - type: CNAME
   value: cname.vercel-dns.com.
-jacob: # Jacob N // @Jacob // U0AEYDUCLKF
-  ttl: 600
+jacob: # Jacob N // @Jacob N // U0AEYDUCLKF
+- ttl: 600
   type: CNAME
-  value: smartsparkcoding.github.io.
+  value: jacobnavaratne.github.io.
 jamesite: # Jame on slack // JamesFerris447@gmail.com // U09K59BPM2M
   ttl: 600
   type: CNAME
