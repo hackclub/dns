@@ -840,6 +840,9 @@ kedvdv: # keithalexandrete@gmail.com
     preference: 20
 - type: TXT
   value: "v=spf1 include:spf.improvmx.com ~all"
+keithte: # keithalexandrete@gmail.com
+- type: ALIAS
+  value: hack.club.
 kevin: # Kevin Yang
   ttl: 600
   type: CNAME
