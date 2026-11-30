@@ -1998,6 +1998,12 @@ evergreen:
 expedition: # johnny@hackclub.com
 - type: CNAME
   value: cname.vercel-dns.com.
+explorables: # jeremy@hackclub.com U06UYA5GMB5
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 explorpheus:
 - octodns:
     cloudflare:
