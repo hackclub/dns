@@ -5603,6 +5603,9 @@ staging.submit:
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
+summary: # echo@hackclub.com
+- type: CNAME
+  value: 02bff556876e00b4.vercel-dns-013.com.
 summer:
 - octodns:
     cloudflare:
