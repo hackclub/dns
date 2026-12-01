@@ -815,6 +815,12 @@ birthday-cards:
 birthdays:
 - type: CNAME
   value: cname.vercel-dns.com.
+bishkek: # abdihamitov2008adel@gmail.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: cname.vercel-dns.com.
 bitstream:
   type: CNAME
   value: ab6cf902bfa9dac8.vercel-dns-016.com.
