@@ -5588,6 +5588,12 @@ styld: # al3x.radu1@gmail.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+styled: # al3x.radu1@gmail.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 submit: # leo@hackclub.com
 - octodns:
     cloudflare:
