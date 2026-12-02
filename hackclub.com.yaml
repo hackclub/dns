@@ -338,6 +338,12 @@ adware: # armand@hackclub.com
 aesthetic:
   type: CNAME
   value: 2046a0f486026442.vercel-dns-016.com.
+agentwrapped: # anson@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 ai: # mahad@hackclub.com U059VC0UDEU
 - octodns:
     cloudflare:
