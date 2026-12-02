@@ -2468,6 +2468,9 @@ grandma: # sebh@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+granola: # U08RUQLU128
+- type: CNAME
+  value: 66d4029c00827ac5.vercel-dns-017.com.
 grass:
 - octodns:
     cloudflare:
