@@ -5816,6 +5816,12 @@ thehackmic:
 theme: # echo@hackclub.com U080A3QP42C
   type: CNAME
   value: b148aa044d637133.vercel-dns-016.com.
+thesis: # cloudglides@proton.me U0A2EKA9FAL
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 thing:
 - type: CNAME
   value: f0288890d87e18f9.vercel-dns-016.com.
