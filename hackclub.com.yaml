@@ -371,6 +371,12 @@ airlock: # manitej@hackclub.com
       proxied: true
   type: A
   value: 178.156.142.136
+aiwrapped: # anson@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 alchemize: # mahasankarshant@gmail.com U096RMRG03G
 - octodns:
     cloudflare:
