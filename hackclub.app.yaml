@@ -59,6 +59,9 @@ export: # admins@hackclub.app
 game1: # admins@hackclub.app
 - type: A
   value: 65.108.74.28
+git: # admins@hackclub.app
+- type: A
+  value: 65.108.74.28
 logs:
 - type: A
   value: 65.21.241.32
