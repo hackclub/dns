@@ -127,6 +127,9 @@ sleepover: # U092CHMLB24
   octodns:
     cloudflare:
       proxied: true
+start: # euan@hackclub.com
+- type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 stasis: # alexp@hackclub.com U01581HFAGZ
   type: CNAME
   value: b9385139e8ff984c.vercel-dns-016.com.
