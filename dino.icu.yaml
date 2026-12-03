@@ -1262,6 +1262,9 @@ reforge: # anantparikh014@gmail.com [U0A9V5E6945] | Reforge YSWS
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+relay: # keithalexandrete@gmail.com
+- type: A
+  value: 216.198.79.1
 render: # samuelessemail@gmail.com -  Render
   ttl: 600
   type: A
