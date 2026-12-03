@@ -59,6 +59,8 @@ export: # admins@hackclub.app
 git: # admins@hackclub.app
 - type: A
   value: 65.108.74.28
+- type: AAAA
+  value: 2a01:4f9:6b:4a05::364
 logs:
 - type: A
   value: 65.21.241.32
