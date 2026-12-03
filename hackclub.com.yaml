@@ -6076,6 +6076,9 @@ undercity:
 underground:
 - type: CNAME
   value: carrotsoups.github.io.
+unenshittify: # U06MMBZBFAN
+- type: CNAME
+  value: duck.hackclub.app.
 unfold: # jenin@hackclub.com
 - octodns:
     cloudflare:
