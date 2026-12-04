@@ -1012,12 +1012,6 @@ caffeinecrash:
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
-cal: # leo@hackclub.com U07BLJ1MBEE
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 api.cal: # leo@hackclub.com U07BLJ1MBEE
   octodns:
     cloudflare:
