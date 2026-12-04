@@ -1028,9 +1028,9 @@ mindson: # by rajan
   type: CNAME
   value: mindson.netlify.app.
 misfit: # rj | rishitjain22@gmail.com U0CAVTL1N3W
-  - ttl: 600
-    type: CNAME
-    value: rishitjain-dev.github.io.
+- ttl: 600
+  type: CNAME
+  value: rishitjain-dev.github.io.
 misskey: #hackisskey | korange753@gmail.com U091Q2MS3T9
 - ttl: 600
   type: ALIAS
