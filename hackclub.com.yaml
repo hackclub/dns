@@ -2680,12 +2680,9 @@ hacklet: # echo@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-hackpad:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+hackpad: # U06PR6B8D37
+- type: CNAME
+  value: 0b211cdc5999b5f4.vercel-dns-013.com.
 hackrail: # alice@hackclub.cc U05MKEZUY67 
   type: CNAME
   octodns:
