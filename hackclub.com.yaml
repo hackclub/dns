@@ -2074,6 +2074,12 @@ fanpage:
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
+farlands: # kartikey@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 fart: # liam@hackclub.com U08EUSU38VC
 - octodns:
     cloudflare:
