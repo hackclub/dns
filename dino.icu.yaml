@@ -1243,6 +1243,9 @@ qr: # A hack club themed QR code generator
 quotes: # ocoincs@gmail.com U091JJ2JF8E
 - type: CNAME
   value: quotes.qwik.top.
+qwerty: # nirvaan@kakao.com U0AF7QR9J77
+- type: CNAME
+  value: duckida.github.io.
 racked: # Jan Koch (jan.koch@hexagonical.ch or <@U087PR1B2HX> on the slack)
 - ttl: 600
   type: CNAME
