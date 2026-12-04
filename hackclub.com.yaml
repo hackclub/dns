@@ -5955,12 +5955,6 @@ trailit: # U091DE0M4NB
       proxied: true
   type: CNAME
   value: 6d37ca718128ed03.vercel-dns-016.com.
-training: # leo@hackclub.com U07BLJ1MBEE
-  type: CNAME
-  octodns:
-    cloudflare:
-      proxied: true
-  value: a.selfhosted.hackclub.com.
 treasure: # pkd2210@gmail.com U091DE0M4NB
 - type: CNAME
   octodns:
