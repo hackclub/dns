@@ -1320,6 +1320,29 @@ cockpit: # leafd@hackclub.com @lfd
       proxied: false
   type: A
   value: 5.161.244.66
+cocoa: # davidp@hackclub.com
+- type: ALIAS
+  value: a.ingress.tier2.infra.hackclub.com.
+  octodns:
+    lenient: true
+    cloudflare:
+      proxied: true
+- type: MX
+  values:
+  - exchange: aspmx.l.google.com.
+    preference: 1
+  - exchange: alt1.aspmx.l.google.com.
+    preference: 5
+  - exchange: alt2.aspmx.l.google.com.
+    preference: 5
+  - exchange: alt3.aspmx.l.google.com.
+    preference: 10
+  - exchange: alt4.aspmx.l.google.com.
+    preference: 10
+- type: TXT
+  values:
+  - google-site-verification=ezdUWrQxnCpA10_GQ6JKwAjVqhl8nOQDM8lLmFm7cMg
+  - v=spf1 include:_spf.google.com ~all
 orgs.cocoa: # davidp@hackclub.com
 - octodns:
     cloudflare:
