@@ -2076,12 +2076,6 @@ fallout: # samliu@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-lab.fallout: # enigmaticprojectorpheus@proton.me
-  octodns:
-    cloudflare:
-      proxied: true
-  type: A
-  value: 158.220.92.237
 lets.fallout: # samliu@hackclub.com anson@hackclub.com
   octodns:
     cloudflare:
