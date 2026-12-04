@@ -664,6 +664,9 @@ axiom: # tanjimkamal1@gmail.com U09ASUK57K8
 az: # echo@hackclub.com U080A3QP42C
 - type: CNAME
   value: 6cdac7be6b2e933b.vercel-dns-016.com.
+back-on-track: # alexjhayes101@gmail.com U078KKF3R1Q
+- type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 backtothefuture: # adithv08@gmail.com U083XGD4XFY
 - octodns:
     cloudflare:
@@ -4333,6 +4336,12 @@ pfp:
 - type: A
   value: 77.90.16.198
 phantom: # stelle@hackclub.com U07F6FMJ97U
+- type: CNAME
+  octodns:
+    cloudflare:
+      proxied: true
+  value: a.ingress.tier2.infra.hackclub.com.
+nephthys-plus.phantom: # stelle@hackclub.com U07F6FMJ97U
 - type: CNAME
   octodns:
     cloudflare:
