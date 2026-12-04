@@ -4832,6 +4832,12 @@ rework: # mgoldbergspar@gmail.com U08TCSANHDX
 riceathon:
   type: CNAME
   value: 1fe8ce5ecab1c74e.vercel-dns-016.com.
+rival: # kartikey@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 ro:
   type: CNAME
   value: cname.vercel-dns.com.
