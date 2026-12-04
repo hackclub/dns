@@ -1,10 +1,7 @@
 ---
 "":
 - type: ALIAS
-  value: a.selfhosted.hackclub.com.
-  octodns:
-    cloudflare:
-      proxied: true
+  value: 06f69cdb166aab4f.vercel-dns-013.com.
 - type: MX
   value:
     exchange: a.selfhosted.hackclub.com.
