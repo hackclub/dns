@@ -4338,6 +4338,12 @@ phantom: # stelle@hackclub.com U07F6FMJ97U
     cloudflare:
       proxied: true
   value: a.ingress.tier2.infra.hackclub.com.
+nephthys-plus.phantom: # stelle@hackclub.com U07F6FMJ97U
+- type: CNAME
+  octodns:
+    cloudflare:
+      proxied: true
+  value: a.ingress.tier2.infra.hackclub.com.
 photos: # tom@daamen.uk U078PH0GBEH
 - type: CNAME
   value: 6b1e660c03c871f3.vercel-dns-013.com.
