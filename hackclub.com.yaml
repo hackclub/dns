@@ -2083,11 +2083,8 @@ lab.fallout: # enigmaticprojectorpheus@proton.me
   type: A
   value: 158.220.92.237
 lets.fallout: # samliu@hackclub.com anson@hackclub.com
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.ingress.tier2.infra.hackclub.com.
+- type: CNAME
+  value: cname.vercel-dns.com.
 fanpage: # echo@hackclub.com
 - type: CNAME
   value: ad65838633bdc187.vercel-dns-013.com.
