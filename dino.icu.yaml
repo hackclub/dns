@@ -1685,14 +1685,14 @@ wilmerportfolio: # wilmerbailon007@gmail.com
 - ttl: 600
   type: CNAME
   value: wilmerbailon007.hackclub.app.
-wilsonshc: # rj | rishitjain22@gmail.com U0CAVTL1N3W
-- ttl: 600
-  type: CNAME
-  value: https://rishitjain-dev.github.io/club-website/
 winterlings: # a site to view winter wonderland projects (contact @ZeroQL on slack for thingies)
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+wilsonshc: # rj | rishitjain22@gmail.com U0CAVTL1N3W
+- ttl: 600
+  type: CNAME
+  value: https://rishitjain-dev.github.io/club-website/
 wordcalc:
   ttl: 600
   type: CNAME
