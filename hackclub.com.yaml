@@ -6367,12 +6367,9 @@ zh:
 zoneout: # KuzuiYaridomi
 - type: CNAME
   value: 7f2b72fee5af223c.vercel-dns-013.com.
-zoo:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+zoo: # echo@hackclub.com
+- type: CNAME
+  value: 5c1db7e989c97570.vercel-dns-013.com.
 zwp:
 - type: A
   value: 172.99.233.117
