@@ -2010,12 +2010,6 @@ events: # leo@hackclub.com
 pm-bounces.events: # leo@hackclub.com
 - type: CNAME
   value: pm.mtasv.net.
-sign.events:
-  octodns:
-    cloudflare:
-      proxied: false
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 evergreen:
 - type: CNAME
   value: cname.vercel-dns.com.
