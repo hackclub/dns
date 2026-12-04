@@ -2669,11 +2669,8 @@ _minecraft._tcp.server.botfights.hackcraft: #  christian on slack U0938MZG8Q6 ev
     target: server.botfights.hackcraft.hackclub.com.
     weight: 0
 lumen.hackcraft: # ascpixi@hackclub.com U082DPCGPST
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+- type: CNAME
+  value: 7b7ecb5260bf3aae.vercel-dns-013.com.
 hackducky: #add hackducky
 - type: CNAME
   value: 6be30c9fb60ab816.vercel-dns-017.com.
