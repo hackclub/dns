@@ -495,12 +495,9 @@ arcadai: # jared@hackclub.com / lynn@hackclub.com
 arcade-wrapped:
 - type: CNAME
   value: cname.vercel-dns.com.
-arcana: #manitej@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+arcana: # manitej@hackclub.com
+- type: CNAME
+  value: 6f53e576ed922b3b.vercel-dns-013.com.
 archer: # antonio@hackclub.com
 - type: CNAME
   value: d02df5e933d654a4.vercel-dns-013.com.
