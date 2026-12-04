@@ -1324,6 +1324,7 @@ cocoa: # davidp@hackclub.com
 - type: ALIAS
   value: a.ingress.tier2.infra.hackclub.com.
   octodns:
+    lenient: true
     cloudflare:
       proxied: true
 - type: MX
