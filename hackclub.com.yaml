@@ -5158,12 +5158,6 @@ count.shipwrecked:
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
-shipyard: # bisherk.almasri@gmail.com U097SRZ6DU7
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 shop: # rushil@hackclub.com U020X4GCWSF
   type: CNAME
   value: 97dea6b524a9cffd.vercel-dns-016.com.
