@@ -50,6 +50,11 @@ purelymail3._domainkey: # admins@hackclub.app
 _psl:
 - type: TXT
   value: https://github.com/publicsuffix/list/pull/2579
+b: # admins@hackclub.app
+- type: AAAA
+  value: 2a01:4f8:212:784::fe
+- type: A
+  value: 136.243.39.158
 "*.b":
 - type: A
   value: 136.243.39.158
