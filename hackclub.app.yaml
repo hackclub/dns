@@ -35,6 +35,11 @@
 "*":
 - type: CNAME
   value: hackclub.app.
+"*.b":
+- type: A
+  value: 136.243.39.158
+- type: AAAA
+  value: 2a01:4f8:212:784::fe
 _dmarc:
 - type: TXT
   value: v=DMARC1\; p=reject\; pct=100\; rua=mailto:re+kezq99w5cqr@dmarc.postmarkapp.com\; sp=none\; aspf=r\;
