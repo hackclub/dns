@@ -13,6 +13,9 @@
 _dmarc:
   type: TXT
   value: v=DMARC1\; p=reject\; sp=reject\; adkim=s\; aspf=s
+resend._domainkey: # echo@hackclub.com U080A3QP42C
+  type: TXT
+  value: p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDlYRHZ/WHKvNJBu+n8AYrPLJBmL6jQSLWPZm2A3xwHlBhxsqT+0t6EaGmguj36p5e3a1M43M4nxYqTcFXuAarig1SmWheWfgFVVuVkfmtm4f9JLBoY7S/dVpVM+MycbDqPpkbHxHBzk+uK0PBGFU+9FUu/LjD8x9bkReiuGbrvJQIDAQAB
 ahoy: # echo@hackclub.com U080A3QP42C
   type: CNAME
   value: 992022aa5b4ad559.vercel-dns-016.com.
@@ -85,6 +88,9 @@ l: # U04CBLNSVH6
 lapse: # anson@hackclub.com
 - type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+m: # echo@hackclub.com
+  type: CNAME
+  value: 866dc8e70347b8cb.vercel-dns-013.com.
 mail: # nora@hackclub.com U06QK6AG3RD
   type: CNAME
   value: a.selfhosted.hackclub.com.
@@ -103,9 +109,6 @@ p: # nora@hackclub.com U06QK6AG3RD
   octodns:
     cloudflare:
       proxied: true
-resend._domainkey: # echo@hackclub.com U080A3QP42C
-  type: TXT
-  value: p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDlYRHZ/WHKvNJBu+n8AYrPLJBmL6jQSLWPZm2A3xwHlBhxsqT+0t6EaGmguj36p5e3a1M43M4nxYqTcFXuAarig1SmWheWfgFVVuVkfmtm4f9JLBoY7S/dVpVM+MycbDqPpkbHxHBzk+uK0PBGFU+9FUu/LjD8x9bkReiuGbrvJQIDAQAB
 ship: # dev@hackclub.com U0261EB1EG7
   type: CNAME
   value: a.selfhosted.hackclub.com.
