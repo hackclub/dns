@@ -4,8 +4,8 @@
   value: 06f69cdb166aab4f.vercel-dns-013.com.
 - type: MX
   value:
-    exchange: a.selfhosted.hackclub.com.
-    preference: 10
+    exchange: receive.forge.rmta.net.
+    preference: 9
 - type: TXT
   values:
   - ahrefs-site-verification_047924a9a454abb4497f9a4389b610eeca5538ca8d46ab4288da0da0b8acc282
@@ -13,9 +13,6 @@
 _dmarc:
   type: TXT
   value: v=DMARC1\; p=reject\; sp=reject\; adkim=s\; aspf=s
-"*._domainkey":
-  type: TXT
-  value: v=DKIM1\; p=
 ahoy: # echo@hackclub.com U080A3QP42C
   type: CNAME
   value: 992022aa5b4ad559.vercel-dns-016.com.
@@ -106,6 +103,9 @@ p: # nora@hackclub.com U06QK6AG3RD
   octodns:
     cloudflare:
       proxied: true
+resend._domainkey: # echo@hackclub.com U080A3QP42C
+  type: TXT
+  value: p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDlYRHZ/WHKvNJBu+n8AYrPLJBmL6jQSLWPZm2A3xwHlBhxsqT+0t6EaGmguj36p5e3a1M43M4nxYqTcFXuAarig1SmWheWfgFVVuVkfmtm4f9JLBoY7S/dVpVM+MycbDqPpkbHxHBzk+uK0PBGFU+9FUu/LjD8x9bkReiuGbrvJQIDAQAB
 ship: # dev@hackclub.com U0261EB1EG7
   type: CNAME
   value: a.selfhosted.hackclub.com.
