@@ -77,9 +77,9 @@ rsvp: # U08PUHSMW4V
 - ttl: 600
   type: A
   value: 192.9.226.154
-wiki: # code.org.establish106@passfwd.com U080F22CTJN | me@graysonv.ca U092DA495UY
+wiki: # code.org.establish106@passfwd.com U080F22CTJN
 - ttl: 600
   type: CNAME
-  value: giants-deep.infra.thirtyseventh.xyz.
+  value: giants-deep.infra.thirtyseventh.xyz. # me@graysonv.ca U092DA495UY
 
 
