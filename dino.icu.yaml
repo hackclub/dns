@@ -764,7 +764,7 @@ idli: # jaykrishnatj@proton.me | Github: https://github.com/idli69
   value: ubu.hackclub.app.
 ihsan: # Ihsanahamedkhan@gmail.com
 - type: CNAME
-  value: cname.vercel-dns.com.
+  value: a.selfhosted.hackclub.com.
 inherit: # contact at mtthsschrbr@proton.me or @mtthsschrbr on slack
 - ttl: 600
   type: CNAME
@@ -922,6 +922,12 @@ librechatadi: # reach.adit.sharma@gmail.com
 lifemaxx: # U0APWRCML2J
 - type: A
   value: 216.198.79.1
+linus: # a+hcdns@linus.my
+- type: CNAME
+  value: linuskang.github.io.
+_github-pages-challenge-linuskang.linus: # a+hcdns@linus.my
+- type: TXT
+  value: 284263ac0fef5ba1521aecc573e47e
 lkmw:
   ttl: 600
   type: CNAME
@@ -1021,6 +1027,10 @@ mindson: # by rajan
   ttl: 600
   type: CNAME
   value: mindson.netlify.app.
+misfit: # rj | rishitjain22@gmail.com U0CAVTL1N3W
+- ttl: 600
+  type: CNAME
+  value: rishitjain-dev.github.io.
 misskey: #hackisskey | korange753@gmail.com U091Q2MS3T9
 - ttl: 600
   type: ALIAS
@@ -1233,6 +1243,9 @@ qr: # A hack club themed QR code generator
 quotes: # ocoincs@gmail.com U091JJ2JF8E
 - type: CNAME
   value: quotes.qwik.top.
+qwerty: # nirvaan@kakao.com U0AF7QR9J77
+- type: CNAME
+  value: duckida.github.io.
 racked: # Jan Koch (jan.koch@hexagonical.ch or <@U087PR1B2HX> on the slack)
 - ttl: 600
   type: CNAME
@@ -1256,6 +1269,9 @@ reforge: # anantparikh014@gmail.com [U0A9V5E6945] | Reforge YSWS
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+relay: # keithalexandrete@gmail.com
+- type: A
+  value: 216.198.79.1
 render: # samuelessemail@gmail.com -  Render
   ttl: 600
   type: A

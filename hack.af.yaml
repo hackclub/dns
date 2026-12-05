@@ -1,7 +1,7 @@
 ---
-"": # zach@hackclub.com U0266FRGP
-- type: ALIAS
-  value: a.selfhosted.hackclub.com.
+"": # echo@hackclub.com
+- type: A
+  value: 64.239.109.1
 - type: MX
   value:
     exchange: mail.hack.af.
@@ -11,9 +11,6 @@
   - v=spf1 include:mailgun.org ~all
   - google-site-verification=ntu4oLX1DPYni0Ti5N_gsW0jgkl7TY1pViqw7Kfcqn8
   - 1password-site-verification=QMNA42JBYBF7HLP6UYIJDMLDXQ     # 1pass domain breach report feature
-"*": # zach@hackclub.com U0266FRGP
-  type: CNAME
-  value: proxyparty.hackclub.com.
 64xoc3uapdq42u63dw6epuciq4nau5nv._domainkey:
   type: CNAME
   value: 64xoc3uapdq42u63dw6epuciq4nau5nv.dkim.amazonses.com.
@@ -31,15 +28,6 @@ w4slhmfjwdthextblpgaxdgzj2y3kw6q._domainkey:
 _dmarc.hack.af:
   type: TXT
   value: "v=DMARC1\\; p=none\\; rua=mailto:team@hackclub.com\\; ruf=mailto:team@hackclub.com\\; fo=1\\; ri=86400"
-app: # echo@hackclub.com U080A3QP42C
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
-as: # ian@hackclub.com  U022XFD2TML
-  type: CNAME
-  value: cname.vercel-dns.com.
-e: # caleb@deniosoftware.com U013B6CPV62
-  type: CNAME
-  value: cname.vercel-dns.com.
 email: # zach@hackclub.com U0266FRGP
   type: CNAME
   value: mailgun.org.
