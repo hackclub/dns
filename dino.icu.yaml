@@ -822,6 +822,9 @@ javier: # by https://github.com/J-cordz - my personal hack club scrapbook
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+jmsshc: # Niko3636@proton.me U0A0HQ4TYJX
+- type: CNAME
+  value: niko.hackclub.app.
 jugaad: # aryan17550@gmail.com
 - ttl: 600
   type: CNAME
