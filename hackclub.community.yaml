@@ -45,14 +45,14 @@ constellation: # me@theutkarsh8939.dev U0AM8ASHEG6 #This is for constellation.th
 - ttl: 600
   type: CNAME
   value: c7eccdb1ac008571.vercel-dns-017.com.
-create-mc: # grayson@vantilborg.ca U092DA495UY # This is for a create minecraft server, see channel C0AD3QV5C5D
+create-mc: # me@graysonv.ca U092DA495UY # This is for a create minecraft server, see channel C0AD3QV5C5D
 - ttl: 600
   type: A
   value: 40.233.121.197
-status.create-mc: # grayson@vantilborg.ca U092DA495UY # This is for the status page of the minecraft server listed above. its the same ip, and im handling it locally with nginx
+status.create-mc: # me@graysonv.ca U092DA495UY # This is for the status page of the minecraft server listed above
 - ttl: 600
-  type: A
-  value: 40.233.121.197
+  type: CNAME
+  value: thirtyseven.hackclub.app
 emoji: # alimad.co.ltd@gmail.com U08LQFRBL6S
 - ttl: 300
   type: CNAME
