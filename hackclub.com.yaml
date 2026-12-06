@@ -5654,6 +5654,12 @@ sunker: # brendan@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+supa: # kadelsandy@gmail.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: cname.vercel-dns.com.
 super-cdn-bot:
 - octodns:
     cloudflare:
