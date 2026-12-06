@@ -4295,6 +4295,12 @@ paw: # U09HQH0PNEN
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+pawgrammed: # U09HQH0PNEN
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 payload: # @Floppy U084UQFF0LC | POC: dhamari@hackclub.com
 - octodns:
     cloudflare:
