@@ -649,9 +649,6 @@ axiom: # tanjimkamal1@gmail.com U09ASUK57K8
 az: # echo@hackclub.com U080A3QP42C
 - type: CNAME
   value: 6cdac7be6b2e933b.vercel-dns-016.com.
-back-on-track: # alexjhayes101@gmail.com U078KKF3R1Q
-- type: CNAME
-  value: a.ingress.tier2.infra.hackclub.com.
 backtothefuture: # adithv08@gmail.com U083XGD4XFY
 - octodns:
     cloudflare:
@@ -2518,6 +2515,9 @@ hack-club-videos-db: # zach@hackclub.com
     cloudflare:
       proxied: true
   type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
+hack-on-track: # alexjhayes101@gmail.com U078KKF3R1Q
+- type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
 hackaccino:
   type: CNAME
