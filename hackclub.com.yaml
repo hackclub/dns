@@ -6160,7 +6160,7 @@ voyage: # nick@hackclub.com U06FMCCDS1K
     cloudflare:
       proxied: true
   type: CNAME
-  value: voyage.k.hackclub.dev.
+  value: a.ingress.tier2.infra.hackclub.com.
 wacky: #euan@hackclub.com @U06T30DNB3L
 - type: CNAME
   value: 580f738934aca539.vercel-dns-016.com.
