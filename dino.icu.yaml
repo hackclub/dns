@@ -1796,6 +1796,9 @@ yuki-rins: # 19979598350@163.com
 - ttl: 600
   type: CNAME
   value: yukirins-021822.hackclub.app.
+edgeonereclaim.listening.yuki-rins: # 19979598350@163.com
+- type: TXT
+  value: reclaim-3ef7a83nhzuur0st3o52a7omuln65if5
 yumm: # ibukunomotude@gmail.com
 - type: CNAME
   value: yumm-burgers-shop.vercel.app.
