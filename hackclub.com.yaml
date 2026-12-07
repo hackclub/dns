@@ -3427,6 +3427,12 @@ jus-study: # brendan@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+nephthys-plus.jus-study: # aoishikkhan@gmail.com U0A5NKH93BJ POC:@brendan
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 kairos: # sebh@hackclub.com
 - octodns:
     cloudflare:
