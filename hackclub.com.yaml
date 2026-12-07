@@ -6155,6 +6155,12 @@ vote: # manitej@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+voyage: # nick@hackclub.com U06FMCCDS1K
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: voyage.k.hackclub.dev.
 wacky: #euan@hackclub.com @U06T30DNB3L
 - type: CNAME
   value: 580f738934aca539.vercel-dns-016.com.
