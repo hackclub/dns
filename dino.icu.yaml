@@ -714,7 +714,7 @@ hcvidisha: # arjavjain0703@gmail.com
   value: cname.vercel-dns.com.
 helios: # U0A06EPFV45 hi@partavocado.cc
 - type: CNAME
-  value: hls-iota.vercel.app.
+  value: hls-ntrn.vercel.app.
 hell: # kawalekkrzysztof233@proton.me U0BE4R92TUJ
 - type: CNAME
   value: hell-login-portal.vercel.app.
