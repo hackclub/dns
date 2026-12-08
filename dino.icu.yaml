@@ -171,8 +171,8 @@ andrew: # by https://github.com/anddddrew
   type: CNAME
   value: nijmeh.xyz.
 anontoolbox: # karelcerny404@seznam.cz U0CC2CFL14L
-- type: A
-  value: 136.243.39.158
+- type: CNAME
+  value: anontoolbox.hackclub.app.
 ansh:
   ttl: 600
   type: CNAME
