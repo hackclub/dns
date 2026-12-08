@@ -5998,7 +5998,7 @@ trek: # sebh@hackclub.com
   value: 4cd60633d1987e58.vercel-dns-013.com.
 trial: # mahasankarshant@gmail.com, U096RMRG03G
 - type: CNAME
-  value: cname.vercel-dns.com.
+  value: 4cec508191290e68.vercel-dns-017.com.
 trickortrace:
 - type: CNAME
   value: onboard-7w9.pages.dev.
