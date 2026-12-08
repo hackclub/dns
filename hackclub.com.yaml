@@ -3162,6 +3162,12 @@ improving:
 infill:
   type: CNAME
   value: 317c390577e92012.vercel-dns-016.com.
+uk.infill: # alexren@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 infinity:
 - octodns:
     cloudflare:
