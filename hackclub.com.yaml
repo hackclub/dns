@@ -4057,8 +4057,8 @@ newsroom: # eps@hackclub.com U09Q8MLTE58 & hc+dns@matmanna.dev U07VA44DNBA;
 - octodns:
     cloudflare:
       proxied: true
-  type: A
-  value: 5.161.100.52   # a.selfhosted.hackclub.com
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 nexus: #manitej@hackclub.com
 - octodns:
     cloudflare:
