@@ -4155,6 +4155,12 @@ ops: # leo@hackclub.com U07BLJ1MBEE
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+oracle: # kartikey@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 orchard: # seb@hackclub.com U07UBCSSQH3
 - octodns:
     cloudflare:
