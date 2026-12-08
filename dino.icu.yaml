@@ -753,8 +753,8 @@ dev.hkgi: # HKGI test instance
   type: CNAME
   value: garden.devcara.com.
 hls: # U0A06EPFV45 hi@partavocado.cc
-- type: CNAME
-  value: hls-ntrn.vercel.app.
+- type: A
+  value: 216.198.79.1
 hmt-clan: # admin@henrymeyer.de U0B1CCSCCLF
 - type: A
   value: 216.198.79.1
