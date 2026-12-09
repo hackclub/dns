@@ -718,6 +718,9 @@ hcvidisha: # arjavjain0703@gmail.com
 helios: # U0A06EPFV45 hi@partavocado.cc
 - type: A
   value: 216.198.79.1
+beta.helios: # U0A06EPFV45 hi@partavocado.cc
+- type: CNAME
+  value: 81eb3e9179b54a8f.vercel-dns-017.com.
 hell: # kawalekkrzysztof233@proton.me U0BE4R92TUJ
 - type: CNAME
   value: hell-login-portal.vercel.app.
@@ -755,6 +758,9 @@ dev.hkgi: # HKGI test instance
 hls: # U0A06EPFV45 hi@partavocado.cc
 - type: A
   value: 216.198.79.1
+beta.hls: # U0A06EPFV45 hi@partavocado.cc
+- type: CNAME
+  value: 81eb3e9179b54a8f.vercel-dns-017.com.
 hmt-clan: # admin@henrymeyer.de U0B1CCSCCLF
 - type: A
   value: 216.198.79.1
