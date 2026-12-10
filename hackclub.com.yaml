@@ -5329,6 +5329,12 @@ portal.sleepover: #celeste@hackclub.com @thegrammarpolice
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
+slop: # maxg@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 slopdance: # smelly@gizzy.gay U08D3AY7BG8
 - octodns:
     cloudflare:
