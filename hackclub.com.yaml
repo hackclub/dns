@@ -831,6 +831,9 @@ blot:
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
+blr: # mihir@hackclub.com U05PRRU5GSJ
+- type: CNAME
+  value: f60eefd7b7a49d2d.vercel-dns-013.com.
 blueprint: # @Jay U08AA6HA82F
 - octodns:
     cloudflare:
