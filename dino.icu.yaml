@@ -689,6 +689,9 @@ hacktive: # Origamibooklover@gmail.com
 - ttl: 600
   type: CNAME
   value: vrhshacktive.github.io.
+hacktrail: # U06PUN13XHT
+- type: CNAME
+  value: swamstick.hackclub.app.
 hacktv:
 - ttl: 600
   type: CNAME
