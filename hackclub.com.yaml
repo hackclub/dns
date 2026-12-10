@@ -6258,6 +6258,9 @@ windmill:
 wisp: # mgoldbergspar@gmail.com U08TCSANHDX
 - type: CNAME
   value: rxs0o9.k.hackclub.dev.
+wj: # wj@wjhackclub.dev
+- type: CNAME
+  value: wjhackclub.github.io.
 wonderland:
 - type: CNAME
   value: cname.vercel-dns.com.
