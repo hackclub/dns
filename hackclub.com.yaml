@@ -5043,6 +5043,12 @@ spyglass.seatime: # same owner as seatime, Orchard project seatime
 security: # parth@hackclub.com U092CHMLB24
   type: CNAME
   value: 7a9237159e4766f7.vercel-dns-016.com.
+selenapost: # selena@hackclub.com U06U1CBK589
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 self-portrait:
 - octodns:
     cloudflare:
