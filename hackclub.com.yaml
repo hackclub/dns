@@ -2094,6 +2094,12 @@ fett: # jared@hackclub.com U07HEH4N8UV
 feud: # emme@hackclub.com U0BELFW91AN
 - type: CNAME
   value: 173aa21d0ffd2063.vercel-dns-016.com.
+files: # zach@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 fillout-hca-redirect: # brendan@hackclub.com
 - octodns:
     cloudflare:
