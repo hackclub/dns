@@ -1603,6 +1603,9 @@ my.ts-derp: # darrenwjlau@gmail.com
 tty: # cloudglides@proton.me U0A2EKA9FAL
 - type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+kedvdv.tumblr: # keithalexandrete@gmail.com
+- type: A
+  value: 66.6.44.4
 turnstilebot: # hola@santiagortega.dev
 - type: CNAME
   value: whatsapp1.alwaysdata.net.
