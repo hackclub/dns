@@ -862,6 +862,9 @@ kedvdv: # keithalexandrete@gmail.com
     preference: 20
 - type: TXT
   value: "v=spf1 include:spf.improvmx.com ~all"
+keithmail: # keithalexandrete@gmail.com
+- type: TXT
+  value: zoho-verification=zb34800211.zmverify.zoho.com
 kevin: # Kevin Yang
   ttl: 600
   type: CNAME
