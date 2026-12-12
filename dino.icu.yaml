@@ -1373,9 +1373,10 @@ saleh: # UNNFFSMT8
   ttl: 300
   type: CNAME
   value: alisaleh.pages.dev # Legacy Veteran Hack Clubber Portfolio Site, Originally (Formerly) Hosted at Saleh.hackclub.com
-sammugames: # singhalshamaksh@gmail.com
-- type: CNAME
-  value: sammugames.github.io.
+sammugames: # singhalshamaksh@gmail.com — https://github.com/sammugames/sammu_games
+- ttl: 600
+  type: CNAME
+  value: sammugames.dpdns.org.
 saturnyx: # https://github.com/saturnyx/saturnyx.github.io
   ttl: 600
   type: CNAME
