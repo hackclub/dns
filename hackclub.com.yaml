@@ -5963,6 +5963,9 @@ www.tist:
 tlap:
   type: CNAME
   value: cname.vercel-dns.com.
+api.tnchess: # tyleruploads@yahoo.com
+- type: CNAME
+  value: tyler-n.hackclub.app.
 tonic:
   octodns:
     cloudflare:
