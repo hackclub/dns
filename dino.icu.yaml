@@ -865,6 +865,21 @@ kedvdv: # keithalexandrete@gmail.com
 keithmail: # keithalexandrete@gmail.com
 - type: TXT
   value: zoho-verification=zb34800211.zmverify.zoho.com
+- type: MX
+  values:
+  - exchange: mx.zoho.com.
+    preference: 10
+- type: MX
+  values:
+  - exchange: mx2.zoho.com.
+    preference: 20
+- type: MX
+  values:
+  - exchange: mx3.zoho.com.
+    preference: 50
+zmail._domainkey.keithmail: # keithalexandrete@gmail.com
+- type: TXT
+  value: "v=DKIM1\\; k=rsa\\; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCHGiyGoXAO4jtwqD/WJVlHwShDOwzSaKRkrs/tvWqFH+al7EnMT7T8Y//mkJRu1uid2Vpl6tiu0gZiZKz/9UneXVF5g1/8kFpZk6IIpwACzI/DEU5xZn9KOeroMfB1lgQ4QrcplKhoS2cDefTmO2QyORjNhGnn7oD8Z+YW5KbaWQIDAQAB"
 kevin: # Kevin Yang
   ttl: 600
   type: CNAME
