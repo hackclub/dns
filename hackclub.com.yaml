@@ -2271,12 +2271,9 @@ forge-cdn: # aarav@hackclub.com
   type: CNAME
   value: b.selfhosted.hackclub.com.
 
-format:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
+format: # zach@hackclub.com
+- type: CNAME
+  value: 4345fa445eed4675.vercel-dns-013.com.
 forms:
   type: CNAME
   value: domains.fillout.com.
