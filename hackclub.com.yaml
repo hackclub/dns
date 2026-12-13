@@ -2996,12 +2996,6 @@ _acme-challenge.ui3.hcb:
   type: TXT
   values:
   - LLPZLAlde42GwtLytAaEQSW__bIemx5nVPJIBgIDPHg
-hcer-public-github-data:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 hctg: # samuelf@hackclub.com U04G40QKAAD
   type: CNAME
   value: 845665561e0f1d0c.vercel-dns-017.com.
