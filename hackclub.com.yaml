@@ -5987,6 +5987,12 @@ tonic:
 toolbox:
   type: CNAME
   value: 8f3ceaaead769d5d.vercel-dns-016.com.
+toolkit: # maxg@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 toolsmith:
   octodns:
     cloudflare:
