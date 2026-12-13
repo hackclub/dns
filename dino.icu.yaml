@@ -822,6 +822,9 @@ jacob: # Jacob N // @Jacob N // U0AEYDUCLKF
 - ttl: 600
   type: CNAME
   value: jacobnavaratne.github.io.
+jailer-archive: # U0BMB0CG5D4
+- type: CNAME
+  value: cname.vercel-dns.com.
 jamesite: # Jame on slack // JamesFerris447@gmail.com // U09K59BPM2M
   ttl: 600
   type: CNAME
