@@ -928,12 +928,9 @@ www.bridgeportohio:
 browserbuddy:
 - type: CNAME
   value: 6ba8f4ef62be7911.vercel-dns-016.com.
-bucky:
-- octodns:
-    cloudflare:
-      proxied: false
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+bucky: # zach@hackclub.com
+- type: CNAME
+  value: 59e9c7f04963966e.vercel-dns-013.com.
 buddy: # johnny@hackclub.com
 - type: CNAME
   value: cname.vercel-dns.com.
