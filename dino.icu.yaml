@@ -1326,6 +1326,10 @@ www: # redirect to bare domain
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+nexora.xyz: # sabhya.aggarwal.18.6@gmail.com U0A9K5RT3HS
+- ttl: 600
+  type: CNAME
+  value: orchard.sabhya.me.
 yahri-staging: # anson@hackclub.com
 - ttl: 600
   type: A
