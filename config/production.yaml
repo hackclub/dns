@@ -126,3 +126,8 @@ zones:
       - config
     targets: 
       - cloudflare-alt
+  hackclub.mom.:
+    sources:
+      - config
+    targets:
+      - cloudflare-alt

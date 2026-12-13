@@ -1,0 +1,21 @@
+---
+'': # mihi U05PRRU5GSJ
+- octodns:
+    cloudflare:
+      auto-ttl: true
+  type: ALIAS
+  value: b7b496020574a0e3.vercel-dns-013.com.
+_vercel: # mihi U05PRRU5GSJ
+- octodns:
+    cloudflare:
+      auto-ttl: true
+  type: TXT
+  values:
+  - vc-domain-verify=hackclub.mom,9d1007c6788cec1c5bea
+  - vc-domain-verify=www.hackclub.mom,a72ebeab08d5f11d39ac
+www: # mihi U05PRRU5GSJ
+- octodns:
+    cloudflare:
+      auto-ttl: true
+  type: CNAME
+  value: b7b496020574a0e3.vercel-dns-013.com.
