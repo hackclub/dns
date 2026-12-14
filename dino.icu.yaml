@@ -23,11 +23,10 @@
 # make sure you're adding your subdomain in alphabetical order, so that it passes the DNS check!
 
 ---
-'': # mahad@hackclub.com (the bare domain)
-- type: ALIAS
-  value: xdonryt4em6uudcgsggr2va2.b.selfhosted.hackclub.com.   # hackclub/dino.icu on coolify (b server)
-- ttl: 600
-  type: MX
+'': # echo@hackclub.com
+- type: A
+  value: 46.225.195.181
+- type: MX
   values:
   - exchange: aspmx.l.google.com.
     preference: 1
