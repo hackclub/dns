@@ -3495,12 +3495,6 @@ assay.lapse: # anson@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-largo: # largo.hackclub.com
-  type: CNAME
-  value: lhscoding.github.io.
-lasa:
-  type: CNAME
-  value: hackclublasa.github.io.
 leaderboard:
   type: CNAME
   value: d504d7ff43570fc2.vercel-dns-016.com.
