@@ -5962,12 +5962,9 @@ www.tist:
 tlap:
   type: CNAME
   value: cname.vercel-dns.com.
-tonic:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+tonic: # echo@hackclub.com
+- type: CNAME
+  value: 6ebcd2aed2f0b3f0.vercel-dns-013.com.
 toolbox:
   type: CNAME
   value: 8f3ceaaead769d5d.vercel-dns-016.com.
