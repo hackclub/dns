@@ -5655,16 +5655,16 @@ submit: # leo@hackclub.com
 summary: # echo@hackclub.com
 - type: CNAME
   value: 02bff556876e00b4.vercel-dns-013.com.
-summer:
+summer: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: A
-  value: 5.161.100.52   # a.selfhosted.hackclub.com
+  value: 46.225.195.181
 - type: TXT
   values:
   - google-site-verification=zx9NMOA8WwJ7FlmnASICBEvNzpAMhWSgX2Api6ROjAk
-  - v=spf1 include:_spf.google.com ~all
+  - "v=spf1 include:_spf.google.com ~all"
 - type: MX
   values:
   - exchange: aspmx.l.google.com.
