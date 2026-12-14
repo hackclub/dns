@@ -3839,6 +3839,12 @@ mini: # U081C6XT885 hackclub@sahana.dev
 minicraft:
   type: CNAME
   value: minicraft-dvk.pages.dev.
+mint: # maxg@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 minustwelve:
   type: CNAME
   value: hackclub.github.io.
