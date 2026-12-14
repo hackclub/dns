@@ -3037,12 +3037,12 @@ highseas:
 highseas-donate:
 - type: CNAME
   value: 992022aa5b4ad559.vercel-dns-016.com.
-highway:
+highway: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: b.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 hijack:
 - octodns:
     cloudflare:
