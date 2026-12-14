@@ -819,12 +819,9 @@ bitstream:
 editor.bitstream:
   type: CNAME
   value: 6b3e5520515c05d6.vercel-dns-016.com.
-blackbox:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+blackbox: # echo@hackclub.com
+- type: CNAME
+  value: 5b1d1559bb21907d.vercel-dns-013.com.
 blare: #U08EUSU38VC liam@hackclub.com
 - type: CNAME
   value: 0ccb2c845a82c668.vercel-dns-016.com.
@@ -845,12 +842,12 @@ blueprint: # @Jay U08AA6HA82F
     cloudflare:
       proxied: true
   type: A
-  value: 5.161.100.52
+  value: 46.225.195.181
 - ttl: 3600
   type: TXT
   values:
   - google-site-verification=ixQvxpdofpawHZyu3IOW_GsfiqYd8Qx-56J7UypZ09M
-  - v=spf1 include:_spf.google.com ~all
+  - "v=spf1 include:_spf.google.com ~all"
 - ttl: 3600
   type: MX
   values:
@@ -928,12 +925,9 @@ www.bridgeportohio:
 browserbuddy:
 - type: CNAME
   value: 6ba8f4ef62be7911.vercel-dns-016.com.
-bucky:
-- octodns:
-    cloudflare:
-      proxied: false
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+bucky: # zach@hackclub.com
+- type: CNAME
+  value: 59e9c7f04963966e.vercel-dns-013.com.
 buddy: # johnny@hackclub.com
 - type: CNAME
   value: cname.vercel-dns.com.
@@ -2261,25 +2255,15 @@ foodie:
 for-reviewers:
 - type: CNAME
   value: souptik-samanta.github.io.
-forge:
+forge: # aarav@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
-forge-cdn: # aarav@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
-
-format:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
+format: # zach@hackclub.com
+- type: CNAME
+  value: 4345fa445eed4675.vercel-dns-013.com.
 forms:
   type: CNAME
   value: domains.fillout.com.
@@ -2996,12 +2980,6 @@ _acme-challenge.ui3.hcb:
   type: TXT
   values:
   - LLPZLAlde42GwtLytAaEQSW__bIemx5nVPJIBgIDPHg
-hcer-public-github-data:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 hctg: # samuelf@hackclub.com U04G40QKAAD
   type: CNAME
   value: 845665561e0f1d0c.vercel-dns-017.com.
@@ -3059,12 +3037,12 @@ highseas:
 highseas-donate:
 - type: CNAME
   value: 992022aa5b4ad559.vercel-dns-016.com.
-highway:
+highway: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: b.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 hijack:
 - octodns:
     cloudflare:
@@ -3517,24 +3495,6 @@ assay.lapse: # anson@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-staging.lapse: # ascpixi@hackclub.com U082DPCGPST
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
-api.staging.lapse: # ascpixi@hackclub.com U082DPCGPST
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
-largo: # largo.hackclub.com
-  type: CNAME
-  value: lhscoding.github.io.
-lasa:
-  type: CNAME
-  value: hackclublasa.github.io.
 leaderboard:
   type: CNAME
   value: d504d7ff43570fc2.vercel-dns-016.com.
@@ -3861,6 +3821,12 @@ mini: # U081C6XT885 hackclub@sahana.dev
 minicraft:
   type: CNAME
   value: minicraft-dvk.pages.dev.
+mint: # maxg@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 minustwelve:
   type: CNAME
   value: hackclub.github.io.
@@ -4611,12 +4577,6 @@ prometheus: # echo@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-prototype: # IRL Hardware event / prototype@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 psn:
 - type: CNAME
   value: psnhackclub.netlify.app.
@@ -5689,16 +5649,16 @@ submit: # leo@hackclub.com
 summary: # echo@hackclub.com
 - type: CNAME
   value: 02bff556876e00b4.vercel-dns-013.com.
-summer:
+summer: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: A
-  value: 5.161.100.52   # a.selfhosted.hackclub.com
+  value: 46.225.195.181
 - type: TXT
   values:
   - google-site-verification=zx9NMOA8WwJ7FlmnASICBEvNzpAMhWSgX2Api6ROjAk
-  - v=spf1 include:_spf.google.com ~all
+  - "v=spf1 include:_spf.google.com ~all"
 - type: MX
   values:
   - exchange: aspmx.l.google.com.
@@ -5719,9 +5679,6 @@ summer-camp: # jenin@hackclub.com // U0926UASBJ7
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-lb.summer:
-  type: A
-  value: 45.8.201.37
 summit:
   type: CNAME
   value: b0215d46951fd2c5.vercel-dns-016.com.
@@ -5978,15 +5935,18 @@ www.tist:
 tlap:
   type: CNAME
   value: cname.vercel-dns.com.
-tonic:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+tonic: # echo@hackclub.com
+- type: CNAME
+  value: 6ebcd2aed2f0b3f0.vercel-dns-013.com.
 toolbox:
   type: CNAME
   value: 8f3ceaaead769d5d.vercel-dns-016.com.
+toolkit: # maxg@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 toolsmith:
   octodns:
     cloudflare:
