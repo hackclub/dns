@@ -582,7 +582,7 @@ athena: # reem@hackclub.com
   value: a.ingress.tier2.infra.hackclub.com.
 athena-magazine: # lola@hackclub.com
 - type: CNAME
-  value: cname.vercel-dns.com.
+  value: d6573f1c3a582830.vercel-dns-013.com.
 award.athena:
 - octodns:
     cloudflare:
