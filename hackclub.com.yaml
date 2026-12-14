@@ -4577,12 +4577,6 @@ prometheus: # echo@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-prototype: # IRL Hardware event / prototype@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 psn:
 - type: CNAME
   value: psnhackclub.netlify.app.
