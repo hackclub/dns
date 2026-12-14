@@ -2298,12 +2298,6 @@ fraser:
 fraud: # echo@hackclub.com U080A3QP42C
   type: CNAME
   value: 69e6505e4a79fd43.vercel-dns-016.com.
-"*.fraud": # neon - neon@hackclub.com
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 lapse.fraud: # anson@hackclub.com
 - octodns:
     cloudflare:
