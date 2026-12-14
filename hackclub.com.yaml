@@ -580,6 +580,9 @@ athena: # reem@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+athena-magazine: # lola@hackclub.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 award.athena:
 - octodns:
     cloudflare:
