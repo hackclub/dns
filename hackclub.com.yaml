@@ -4037,6 +4037,9 @@ nest: # admins@hackclub.app
 "*.nest": # admins@hackclub.app
 - type: CNAME
   value: hackclub.app.
+nesthc: # arudradey@proton.me
+- type: CNAME
+  value: 37078eab5085dcb2.vercel-dns-017.com.
 news: # eps@hackclub.com U09Q8MLTE58 & hc+dns@matmanna.dev U07VA44DNBA;
 - type: A
   value: 216.150.1.1
