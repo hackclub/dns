@@ -3215,7 +3215,10 @@ registry.tier2.infra: # seb@hackclub.com U07UBCSSQH3
     cloudflare:
       proxied: true
   value: a.ingress.tier2.infra.hackclub.com.
-coolify.tier3.infra:
+coolify.tier3.infra: # nora@hackclub.com U06QK6AG3RD
+  octodns:
+    cloudflare:
+      proxied: true
   type: CNAME
   value: static.86.92.78.5.clients.your-server.de.
 sideboard.tier3.infra:
@@ -5066,7 +5069,10 @@ a.identity.selfhosted:
 "*.a.identity.selfhosted":
   type: CNAME
   value: static.205.141.156.178.clients.your-server.de.
-control.identity.selfhosted:
+control.identity.selfhosted: # nora@hackclub.com U06QK6AG3RD
+  octodns:
+    cloudflare:
+      proxied: true
   type: CNAME
   value: static.20.176.78.5.clients.your-server.de.
 a.limited.selfhosted:
@@ -5081,7 +5087,10 @@ b.limited.selfhosted:
 "*.b.limited.selfhosted":
   type: CNAME
   value: static.234.231.21.65.clients.your-server.de.
-coolify.limited.selfhosted:
+coolify.limited.selfhosted: # nora@hackclub.com U06QK6AG3RD
+  octodns:
+    cloudflare:
+      proxied: true
   type: CNAME
   value: static.239.94.78.5.clients.your-server.de.
 hackatime.limited.selfhosted:
