@@ -3318,12 +3318,12 @@ iter:
 ja:
   type: CNAME
   value: a05569dabb46ea5b.vercel-dns-016.com.
-jackpot: # emmaborghi@hackclub.com U078DFX40A2
-  octodns:
+jackpot: # echo@hackclub.com
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: b.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 jackpotstaging: # emmaborghi@hackclub.com U078DFX40A2
   octodns:
     cloudflare:
