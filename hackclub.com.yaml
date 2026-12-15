@@ -4754,11 +4754,11 @@ remix: # dhamari@hackclub.com U08RWM5U4L9
   type: CNAME
   value: a.selfhosted.hackclub.com.
 remixed: # ascpixi@hackclub.com U082DPCGPST
-  octodns:
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 resolution: # dhamari@hackclub.com // jenin@hackclub.com
 - type: A
   value: 216.150.1.1   # Vercel
