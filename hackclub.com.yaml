@@ -580,6 +580,9 @@ athena: # reem@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+athena-magazine: # lola@hackclub.com
+- type: CNAME
+  value: d6573f1c3a582830.vercel-dns-013.com.
 award.athena:
 - octodns:
     cloudflare:
@@ -1247,6 +1250,12 @@ clam: # mihir@hackclub.com U0BC86VAYT0
 - type: A
   value: 141.148.195.78
   ttl: 600
+clanker: # kartikey@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 class: # johnny@hackclub.com U0AA446NTJA, Orchard project hack-class
 - octodns:
     cloudflare:
@@ -2295,12 +2304,6 @@ fraser:
 fraud: # echo@hackclub.com U080A3QP42C
   type: CNAME
   value: 69e6505e4a79fd43.vercel-dns-016.com.
-"*.fraud": # neon - neon@hackclub.com
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 lapse.fraud: # anson@hackclub.com
 - octodns:
     cloudflare:
@@ -5290,17 +5293,11 @@ skyscrapper:
   type: CNAME
   value: 84055516a4e35820.vercel-dns-016.com.
 slack: # eps@hackclub.com
-  octodns:
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
-slack-gateway:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 slack-id:
   type: CNAME
   value: d7004db01096445f.vercel-dns-016.com.
@@ -5334,12 +5331,6 @@ slop: # maxg@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-slopdance: # smelly@gizzy.gay U08D3AY7BG8
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 slorp: # U07BLJ1MBEE
 - octodns:
     cloudflare:
