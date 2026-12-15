@@ -396,12 +396,6 @@ notifications.alchemize: # aoishikkhan@gmail.com U0A5NKH93BJ & POC: josias@hackc
     cloudflare:
       proxied: true
   value: a.ingress.tier2.infra.hackclub.com.
-alley:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 alpine:
 - type: CNAME
   value: 7fda3a1f50ff7231.vercel-dns-016.com.
