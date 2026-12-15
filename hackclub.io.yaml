@@ -31,3 +31,6 @@ google._domainkey:
 donate:
   type: CNAME
   value: a.selfhosted.hackclub.com.
+jordan: # sandelaevan@gmail.com
+- type: CNAME
+  value: twelve12-max.github.io.
