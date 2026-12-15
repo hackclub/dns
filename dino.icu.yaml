@@ -221,6 +221,9 @@ automake: # obagaming@gmail.com U0A1G9F445D
 avika: # cspythoncoder@icloud.com
 - type: CNAME
   value: cname.vercel-dns.com.
+avikajugran: # cspythoncoder@icloud.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 avsc:
   ttl: 600
   type: CNAME
