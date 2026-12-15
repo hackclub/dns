@@ -3324,12 +3324,6 @@ jackpot: # emmaborghi@hackclub.com U078DFX40A2
       proxied: true
   type: CNAME
   value: b.selfhosted.hackclub.com.
-jackpotstaging: # emmaborghi@hackclub.com U078DFX40A2
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 jagiellonbitbrewers:
 - type: CNAME
   value: jagiellon-bitbrewers.github.io.
