@@ -1250,6 +1250,12 @@ clam: # mihir@hackclub.com U0BC86VAYT0
 - type: A
   value: 141.148.195.78
   ttl: 600
+clanker: # kartikey@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 class: # johnny@hackclub.com U0AA446NTJA, Orchard project hack-class
 - octodns:
     cloudflare:
