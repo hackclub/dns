@@ -1522,9 +1522,6 @@ review.cq: # ruben@scstudios.tech U0AHNB20WDD
       proxied: true
   type: CNAME
   value: 8a64f8c1-b834-4ad1-822d-da8763edf42e.cfargotunnel.com.
-craft:
-- type: CNAME
-  value: craft-ept.pages.dev.
 craftr:
 - octodns:
     cloudflare:
