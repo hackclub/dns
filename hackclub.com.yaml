@@ -4738,12 +4738,6 @@ relive: # sebh@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-remix: # dhamari@hackclub.com U08RWM5U4L9
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 remixed: # ascpixi@hackclub.com U082DPCGPST
 - octodns:
     cloudflare:
