@@ -218,6 +218,9 @@ automake: # obagaming@gmail.com U0A1G9F445D
 - ttl: 600
   type: A
   value: 216.198.79.1
+avika: # cspythoncoder@icloud.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 avikajugran: # cspythoncoder@icloud.com
 - type: CNAME
   value: cname.vercel-dns.com.
@@ -1108,6 +1111,9 @@ mysphere: # U081RF7D23D
   ttl: 600
   type: CNAME
   value: mh-wah.github.io.
+nesthc: # arudradey@proton.me
+- type: A
+  value: 216.198.79.1
 net: # not.amplify@night-x.com
 - ttl: 600
   type: CNAME
