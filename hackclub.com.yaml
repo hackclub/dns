@@ -2986,9 +2986,6 @@ heist:
 heist-api:
 - type: CNAME
   value: heist-api.iunstable0.com.
-helm:
-- type: CNAME
-  value: helm-bgh.pages.dev.
 help: # U096RMRG03G -- for #help channel in slack
   type: CNAME
   value: 262fbe4a85815191.vercel-dns-016.com.
