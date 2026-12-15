@@ -1525,12 +1525,6 @@ review.cq: # ruben@scstudios.tech U0AHNB20WDD
 craft:
 - type: CNAME
   value: craft-ept.pages.dev.
-craftr:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 crates:
 - octodns:
     cloudflare:
