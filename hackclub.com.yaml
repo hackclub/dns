@@ -3319,11 +3319,11 @@ ja:
   type: CNAME
   value: a05569dabb46ea5b.vercel-dns-016.com.
 jackpot: # emmaborghi@hackclub.com U078DFX40A2
-  octodns:
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: b.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 jagiellonbitbrewers:
 - type: CNAME
   value: jagiellon-bitbrewers.github.io.
