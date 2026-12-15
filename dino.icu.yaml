@@ -172,6 +172,8 @@ andrew: # by https://github.com/anddddrew
 anontoolbox: # karelcerny404@seznam.cz U0CC2CFL14L
 - type: ALIAS
   value: anontoolbox.hackclub.app.
+  octodns:
+    lenient: true
 ansh:
   ttl: 600
   type: CNAME
