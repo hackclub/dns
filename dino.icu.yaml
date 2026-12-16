@@ -49,6 +49,9 @@
 #   ttl: 600
 #   type: CNAME
 #   value: cname.vercel-dns.com.
+'3ditor': # keithalexandrete@gmail.com
+- type: CNAME
+  value: edge.redirect.pizza.
 8-bit: # narangswarit02@gmail.com Swarit Narang // hellonearth311
 - ttl: 600
   type: A
