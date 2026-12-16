@@ -870,6 +870,9 @@ kedvdv: # keithalexandrete@gmail.com
     preference: 20
 - type: TXT
   value: "v=spf1 include:spf.improvmx.com ~all"
+_github-pages-challenge-kedvdv.kedvdv: # keithalexandrete@gmail.com
+- type: TXT
+  value: 7577bab7dee3adf2e76e30da6c3431
 keithmail: # keithalexandrete@gmail.com
 - type: TXT
   value: zoho-verification=zb34800211.zmverify.zoho.com
