@@ -1272,6 +1272,9 @@ pronumberguessing: # jmcclendon8383@gmail.com
 ptcg: # richarddiscord@duck.com
 - type: A
   value: 130.61.17.229
+pv: # U0BMB0CG5D4
+- type: CNAME
+  value: cname.vercel-dns.com.
 pv0: # slack ID: U0AUTFQQUQP
   ttl: 600
   type: CNAME
