@@ -5241,6 +5241,9 @@ siege:
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
+sierra: # lola@hackclub.com
+- type: CNAME
+  value: 3bf96e938eae33d5.vercel-dns-013.com.
 signature:
   octodns:
     cloudflare:
