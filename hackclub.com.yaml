@@ -3839,9 +3839,12 @@ moonbeam:
 intro.moonbeam:
   type: CNAME
   value: 8383d3776ee900c9.vercel-dns-016.com.
-moonshot: # U078DFX40A2
+moonshot: # echo@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
   type: CNAME
-  value: 43b58a0d93f8e1dc.vercel-dns-016.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 morp: # @Olive, U07BN55GN3D
 - octodns:
     cloudflare:
