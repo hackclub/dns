@@ -5523,9 +5523,8 @@ stasis: # @Jay U08AA6HA82F
 - octodns:
     cloudflare:
       proxied: true
-  ttl: 3600
   type: A
-  value: 168.119.213.56
+  value: 46.225.195.181
 - ttl: 3600
   type: MX
   values:
@@ -5543,7 +5542,7 @@ stasis: # @Jay U08AA6HA82F
   type: TXT
   values:
   - google-site-verification=vA4LKdKdGqrSKrEToVWGkpJGZLvStp817KuTrgof-7Q
-  - v=spf1 include:_spf.google.com ~all
+  - "v=spf1 include:_spf.google.com ~all"
 stasis-staging: # alexp@hackclub.com
 - octodns:
     cloudflare:
