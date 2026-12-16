@@ -4251,9 +4251,6 @@ page:
 pagering: # hey@gideon.sh U09D42Q0ARJ
   type: CNAME
   value: 5105b9b8d814fbc1.vercel-dns-017.com.
-panorama:
-  type: CNAME
-  value: panorama-countdown.pages.dev.
 paperclip: # selena@hackclub.com U06U1CBK589
 - octodns:
     cloudflare:
