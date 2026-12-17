@@ -5591,12 +5591,6 @@ steelyard: # mattsoh@hackclub.com U07DPHQCCCS
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-steelyard-local: # mattsoh@hackclub.com U07DPHQCCCS
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.ingress.tier2.infra.hackclub.com.
 stern: # antonio@hackclub.com
 - type: CNAME
   value: cname.vercel-dns.com.
