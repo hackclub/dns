@@ -40,6 +40,7 @@
   - facebook-domain-verification=z5cyjpqj1fvx5315wk3ahnkx4ohi6r
   - facebook-domain-verification=n1zcixmsek4ujgvgkxd65dlhien1lk
   - anthropic-domain-verification-hkth5m=hheIAy80WjbR1ZRaKVlWYZ0Z6     # alex@hackclub.com / gary@hackclub.com
+  - anthropic-directory-verification=960e1a01df31df31dbc704f17bd1ae9a     # HCB MCP (Anthropic directory)
   - openai-domain-verification=dv-q7BgA5BnEgzJJSueBRxwENjx     # hcb@hackclub.com
   - tiktok-developers-site-verification=RsJXRJ21U8eWrk0yPIt16nVmnLD8VBN3     # zach@hackclub.com
   - resend-domain-verification=07a9465d9813d638e40e813af4d4aa8c     # echo@hackclub.com
