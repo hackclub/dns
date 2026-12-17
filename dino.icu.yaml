@@ -80,7 +80,7 @@ airborne: # by U0807ADEC6L // @Manan
 - ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
-alevelmaths: # by https://github.com/kessokubandforever
+alevelmaths: # cinderallem@gmail.com https://github.com/kessokubandforever
 - type: CNAME
   value: kessokubandforever.github.io.
 
