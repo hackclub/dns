@@ -1234,10 +1234,6 @@ cinema:
 circazine: # lola@hackclub.com
 - type: CNAME
   value: 6f4dc5f527711f20.vercel-dns-013.com.
-clam: # mihir@hackclub.com U0BC86VAYT0
-- type: A
-  value: 141.148.195.78
-  ttl: 600
 clanker: # kartikey@hackclub.com
 - octodns:
     cloudflare:
