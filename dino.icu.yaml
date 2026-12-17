@@ -76,6 +76,10 @@ ai: # Suprised no one took this yet!
 - ttl: 600   # + AI
   type: CNAME   # https://github.com/elijah629/web2050,
   value: e.hackclub.app.   # > the internet except everything is and was vibe coded
+alevelmaths: # by https://github.com/kessokubandforever
+- type: CNAME
+  value: kessokubandforever.github.io.
+
 airborne: # by U0807ADEC6L // @Manan
 - ttl: 600
   type: CNAME
