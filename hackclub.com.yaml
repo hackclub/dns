@@ -4985,12 +4985,6 @@ sculpted: # davidp@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-search: # U059VC0UDEU
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 seatime: # karo@hackclub.com, Orchard project seatime
 - octodns:
     cloudflare:
