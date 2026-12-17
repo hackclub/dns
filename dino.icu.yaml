@@ -80,6 +80,7 @@ airborne: # by U0807ADEC6L // @Manan
 - ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
+
 ajhalili2006: # ajhalili2006@andreijiroh.dev https://gitlab.com/andreijiroh-dev/launchpad
 - ttl: 600
   type: A
@@ -89,6 +90,9 @@ _acme-challenge.ajhalili2006: # ajhalili2006@andreijiroh.dev https://gitlab.com/
 - ttl: 600
   type: CNAME
   value: 3a1ea03c191e234288b279704763e052._acme.deno.net.
+alevelmaths: # cinderallem@gmail.com https://github.com/kessokubandforever
+- type: CNAME
+  value: kessokubandforever.github.io.
 # Alumni Society (https://github.com/hackclub-alumni/meta/issues/1)
 # Records are primarily managed by @ajhalili2006 (U07CAPBB9B5), although other alums
 # can manage them by coordinating at #alums channel or https://github.com/hackclub-alumni/meta.
