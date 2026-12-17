@@ -675,6 +675,10 @@ goship: # BnaJns - U08R49H9VRV
   ttl: 600
   type: CNAME
   value: goship.bnajns.hackclub.app.
+guides: # U0896R8U9FT
+- ttl: 600
+  type: CNAME
+  value: fazin.hackclub.app.
 hackai: # coolcream - U096RMRG03G
 - ttl: 600
   type: A
