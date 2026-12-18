@@ -6092,8 +6092,8 @@ uplink: # brendan@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
-  type: CNAME
-  value: a.ingress.tier2.infra.hackclub.com.
+  type: A
+  value: 46.225.195.181
 - ttl: 3600
   type: TXT
   values:
