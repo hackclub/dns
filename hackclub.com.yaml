@@ -6202,6 +6202,9 @@ waveform: # echo@hackclub.com U080A3QP42C
 waypoint: # contactloganpeterson@gmail.com U079WLY0HLY
   type: CNAME
   value: cb3b0faa6f4c04a7.vercel-dns-016.com.
+api.waypoint: # logan@hackclub.com
+- type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 webdev: # lynn@hackclub.com U07ULNFPQ4T
   type: CNAME
   value: 7d8a0b8aac5ada06.vercel-dns-016.com.
