@@ -4730,6 +4730,12 @@ remixed: # ascpixi@hackclub.com U082DPCGPST
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+reship: # barnav@hackclub.com U08RVF1BAN4
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 resolution: # dhamari@hackclub.com // jenin@hackclub.com
 - type: A
   value: 216.150.1.1   # Vercel
