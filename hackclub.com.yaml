@@ -3630,6 +3630,12 @@ testing.mail:
 mailo._domainkey.testing.mail:
   type: TXT
   value: k=rsa
+makeitcount: # maxg@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 manifest: #manitej@hackclub.com
 - octodns:
     cloudflare:
