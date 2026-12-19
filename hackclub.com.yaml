@@ -335,10 +335,7 @@ account: # nora@hackclub.com U06QK6AG3RD
     cloudflare:
       proxied: true
 advent: # anson@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
+- type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
 adware: # armand@hackclub.com
 - type: CNAME
