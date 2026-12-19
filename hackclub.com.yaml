@@ -376,12 +376,6 @@ airbridge: # @msw max@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-airlock: # manitej@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: A
-  value: 178.156.142.136
 alchemize: # mahasankarshant@gmail.com U096RMRG03G
 - octodns:
     cloudflare:
