@@ -2658,9 +2658,12 @@ hacky-holidays:
 hackyeah: # jenny@hackclub.com
 - type: CNAME
   value: cname.3ed10d6d3b65260a.vercel-dns-013.com.
-hackyholidays:
+hackyholidays: # sebh@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
   type: CNAME
-  value: cname.vercel-dns.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 haggle: # sebh@hackclub.com
 - octodns:
     cloudflare:
