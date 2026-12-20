@@ -3301,12 +3301,12 @@ jolly: # jolly@hackclub.com U08CJCZ2Z9S
 jolts: # anson@hackclub.com
 - type: CNAME
   value: 6d872b95abb8489d.vercel-dns-013.com.
-journey:
+journey: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 jpeg:
 - type: CNAME
   value: cname.vercel-dns.com.
