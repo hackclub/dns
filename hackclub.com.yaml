@@ -1277,12 +1277,18 @@ cocoa: # davidp@hackclub.com
   values:
   - google-site-verification=ezdUWrQxnCpA10_GQ6JKwAjVqhl8nOQDM8lLmFm7cMg
   - v=spf1 include:_spf.google.com ~all
+'20261220222500pm._domainkey.cocoa': # leo@hackclub.com U07BLJ1MBEE
+- type: TXT
+  value: k=rsa\;p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCCZ3zb4l444bN+6//4XqiCJ4+D71dHVLNCnztzyKhxxZCRkR2Bbcina1bNjfV822rF0pjKYD8cIPvC0zO3l3MMLFucXUN4Io+A+TDUmdv0LqMDL3b7NOMpUw6jDbBsSeNfGt4dQUmnwomot6eMNEHd034qUOk8Swdm6XHWDzQS4wIDAQAB
 orgs.cocoa: # davidp@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+pm-bounces.cocoa: # leo@hackclub.com U07BLJ1MBEE
+- type: CNAME
+  value: pm.mtasv.net.
 codecafe:
 - type: CNAME
   value: cname.vercel-dns.com.
