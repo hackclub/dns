@@ -454,12 +454,6 @@ apis: # santi@hackclub.com
 apocalypse:
 - type: CNAME
   value: aa060dd312321f2d.vercel-dns-016.com.
-app:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 apply:
   type: CNAME
   value: 8166b11b0711c97f.vercel-dns-016.com.
