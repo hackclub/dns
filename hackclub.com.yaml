@@ -397,18 +397,6 @@ amber: # U054VC2KM9P
       proxied: false
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-amigo: # nathan@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
-amiigo: # nathan@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 anansi:
 - type: CNAME
   value: be1d0f8f89b7f7e1.vercel-dns-016.com.
