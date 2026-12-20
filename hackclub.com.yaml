@@ -932,12 +932,6 @@ metabase.buildboard: #alexvd@hackclub.com && dhamari@hackclub.com
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
-unleash.buildboard: #dhamari@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: unleash-k8wgsws4sco8gcoscksow0o4.a.selfhosted.hackclub.com.
 builders-club: # soonk@hacklub.com
   octodns:
     cloudflare:
