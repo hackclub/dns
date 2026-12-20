@@ -3286,12 +3286,6 @@ jams: # echo@hackclub.com U080A3QP42C
 jank:
 - type: CNAME
   value: e5d47d2892b2bea7.vercel-dns-016.com.
-jenin-mail: #jenin@hackclub.com
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 jet:
 - type: CNAME
   value: 93403cee35b42da2.vercel-dns-016.com.
