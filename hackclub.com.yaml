@@ -1543,12 +1543,6 @@ d0a9c612-6ccd-4237-829a-e6bcd4e17d4a: # alex@hackclub.com
 darkroom: # U07904YUJ6A
 - type: CNAME
   value: 9ba6cf5aeda78bdd.vercel-dns-013.com.
-dashboard:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 data: # leo@hackclub.com
 - octodns:
     cloudflare:
