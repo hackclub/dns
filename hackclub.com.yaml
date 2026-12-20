@@ -282,6 +282,7 @@ _vercel: #
   - "vc-domain-verify=giftbox.hackclub.com,ec53c6654e43c9729e72"
   - "vc-domain-verify=hackatime-badge.hackclub.com,60373d0b6c8c20a2bf7f"
   - "vc-domain-verify=hackducky.hackclub.com,511bdb3387c304b630b6"
+  - "vc-domain-verify=hackout.hackclub.com,a2cac5595c329ba3f993"
   - "vc-domain-verify=hacktheoctober.hackclub.com,398820f3528f76722590"
   - "vc-domain-verify=hacky-holidays.hackclub.com,c8f8c52c1790e239650e"
   - "vc-domain-verify=hackyholidays.hackclub.com,dcb0e995448d8cfaae37"
@@ -2645,7 +2646,7 @@ hacklet: # echo@hackclub.com
   value: a.ingress.tier2.infra.hackclub.com.
 hackout: # jazilhani@gmail.com
 - type: CNAME
-  value: cname.vercel-dns.com.
+  value: 77dda0bcbff81441.vercel-dns-017.com.
 hackpad: # U06PR6B8D37
 - type: CNAME
   value: 0b211cdc5999b5f4.vercel-dns-013.com.
