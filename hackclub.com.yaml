@@ -659,12 +659,6 @@ badge: # leo@hackclub.com
 bag:
   type: CNAME
   value: c1d487f11a10ad5d.vercel-dns-016.com.
-bag-api:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: bag-api.a.selfhosted.hackclub.com.
 bakebuild: # dhyan@hackclub.com // U0824G9PTFE
 - octodns:
     cloudflare:
