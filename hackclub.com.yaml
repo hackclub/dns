@@ -1066,12 +1066,12 @@ capitol: # antonio@hackclub.com
 capsule:
 - type: CNAME
   value: cname.vercel-dns.com.
-carnival:
+carnival: # josias@hackclub.com U01PJ08PR7S
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 cascade:
   type: CNAME
   value: 2ece7ab0ecc306c7.vercel-dns-016.com.
