@@ -26,9 +26,6 @@ _acme-challenge.curl:
 gverify:
   type: CNAME
   value: a.selfhosted.hackclub.com.
-internal:
-  type: A
-  value: 138.197.18.43
 maps:
   type: CNAME
   value: f5e7996f6a74bcc1.vercel-dns-016.com.
