@@ -1152,10 +1152,6 @@ niilas: # Niilas - repo: https://github.com/niilasoika/niilas.dino.icu
   ttl: 600
   type: CNAME
   value: niilasoika.github.io.
-nimit: #https://github.com/NimitVijayvargee/nimitvijayvargee.github.io/
-  ttl: 600
-  type: CNAME
-  value: nimitvijayvargee.github.io.
 nobenexora: # @noben_nobi | U0BK4TLEGSD
 - type: CNAME
   value: cname.vercel-dns.com.
