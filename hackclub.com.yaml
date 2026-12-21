@@ -5095,14 +5095,14 @@ ships: # neon+dnsships@hackclub.com  U07L45W79E1
   octodns:
     cloudflare:
       proxied: true
-  type: A
-  value: 5.161.100.52
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 api.ships: # neon+dnsships@hackclub.com  U07L45W79E1
   octodns:
     cloudflare:
       proxied: true
-  type: A
-  value: 5.161.100.52
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 shipwrecked:
 - octodns:
     cloudflare:
