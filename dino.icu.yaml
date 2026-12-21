@@ -218,6 +218,9 @@ asclub: # Jacob N // @Jacob // U0AEYDUCLKF // jacob.navaratne@outlook.com
 ashtec: # jacob.navaratne@outlook.com / U0AEYDUCLKF
 - type: CNAME
   value: mini-jacob.hackclub.app.
+resend._domainkey.atb: # karelcerny404@seznam.cz U0CC2CFL14L
+- type: TXT
+  value: p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDgRSukpoowlJCC5G/BnMmKKy+EfhYb11iJDGP519CEKWPhvQ3YgC2QjucAZaDWhF0Js9ie6xlDgW2G+Ce/XdBRNdTkTQLP9alygZKqwueAr+bKEPW1GQjWn+Jvx/qa6VQRlyNL5xEUmrStlgYDcSiY26aHNVF4nc/YGClWGnpylwIDAQAB
 automake: # obagaming@gmail.com U0A1G9F445D
 - ttl: 600
   type: A
