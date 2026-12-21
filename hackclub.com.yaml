@@ -1242,6 +1242,12 @@ clutter: # echo@hackclub.com
 cmd-k:
   type: CNAME
   value: 5c7ac559fc7072e5.vercel-dns-016.com.
+cobalt: # echo@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 cockpit: # leafd@hackclub.com @lfd
 - octodns:
     cloudflare:
