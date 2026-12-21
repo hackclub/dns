@@ -1375,11 +1375,11 @@ conman: # nora@hackclub.com U06QK6AG3RD
   type: CNAME
   value: a.limited.selfhosted.hackclub.com.
 construct: # U07H3E1CW7J
-  octodns:
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 contact-helper:
 - type: CNAME
   value: cname.vercel-dns.com.
