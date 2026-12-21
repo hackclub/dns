@@ -5971,6 +5971,9 @@ tty: # cloudglides@proton.me U0A2EKA9FAL
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+ttytrivia: # Gauthamkrishnaprad2@gmail.com
+- type: CNAME
+  value: trivia.hackclub.app.
 turfwars: # mihir@hackclub.com
 - type: CNAME
   octodns:
