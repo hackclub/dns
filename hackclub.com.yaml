@@ -3288,9 +3288,6 @@ jams: # echo@hackclub.com U080A3QP42C
 jank:
 - type: CNAME
   value: e5d47d2892b2bea7.vercel-dns-016.com.
-jet:
-- type: CNAME
-  value: 93403cee35b42da2.vercel-dns-016.com.
 jobs: # echo@hackclub.com U080A3QP42C
 - octodns:
     cloudflare:
