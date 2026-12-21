@@ -2434,12 +2434,12 @@ groundplane:
 groups:
   type: CNAME
   value: ghs.googlehosted.com.
-grub:
-  octodns:
+grub: # echo@hackclub.com
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 guides: # reem@hackclub.com U06U80G86H1
   octodns:
     cloudflare:
