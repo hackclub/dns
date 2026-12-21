@@ -5648,9 +5648,6 @@ take-two: # alexren@hackclub.com
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
-takeout:
-  type: A
-  value: 68.183.252.105
 tapestry: # kartikey@hackclub.com
 - octodns:
     cloudflare:
