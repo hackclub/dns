@@ -1781,12 +1781,12 @@ embassy: # cloudglides@proton.me U0A2EKA9FAL
 ember:
   type: CNAME
   value: 775a47043c4456c9.vercel-dns-016.com.
-emerge:
-  octodns:
+emerge: # euan@hackclub.com
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 emporium:
 - type: CNAME
   value: 27cbbde38306f198.vercel-dns-016.com.
