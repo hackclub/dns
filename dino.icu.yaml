@@ -444,10 +444,6 @@ cr:
   ttl: 600
   type: CNAME
   value: cname.vercel-dns.com.
-cslide:
-  ttl: 600
-  type: CNAME
-  value: leecheeyong.github.io.
 cupertab: # zeyadhost@duck.com U0A7VPG9RD4
 - type: CNAME
   value: zeyadhost.github.io.
@@ -640,10 +636,6 @@ fokus: # https://github.com/leecheeyong/fokus
   ttl: 600
   type: CNAME
   value: leecheeyong.github.io.
-foodshuffle: #scrapyard seattle team foodshuffle project
-- ttl: 600
-  type: A
-  value: 161.35.238.105
 fr: #dwait.pandhi@gmail.com Dwait Pandhi
 - ttl: 600
   type: A
@@ -995,10 +987,6 @@ lookout-stage: # anson@hackclub.com
   ttl: 600
   type: A
   value: 96.9.228.153
-low-ping: # roblox low ping finder site thingy; by https://github.com/lem6ns
-  ttl: 600
-  type: CNAME
-  value: lem6ns.github.io.
 lyon:
   ttl: 600
   type: CNAME
@@ -1100,10 +1088,6 @@ motivation:
   ttl: 600
   type: CNAME
   value: maxwofford.github.io.
-mthlpbs:
-- ttl: 600
-  type: CNAME
-  value: mthlpbs.github.io.
 mutate: # Pookstir U095D212WC8
 - ttl: 600
   type: CNAME
@@ -1152,10 +1136,6 @@ niilas: # Niilas - repo: https://github.com/niilasoika/niilas.dino.icu
   ttl: 600
   type: CNAME
   value: niilasoika.github.io.
-nimit: #https://github.com/NimitVijayvargee/nimitvijayvargee.github.io/
-  ttl: 600
-  type: CNAME
-  value: nimitvijayvargee.github.io.
 nobenexora: # @noben_nobi | U0BK4TLEGSD
 - type: CNAME
   value: cname.vercel-dns.com.
@@ -1408,10 +1388,6 @@ sammugames: # singhalshamaksh@gmail.com — https://github.com/sammugames/sammu_
 - ttl: 600
   type: CNAME
   value: sammugames.dpdns.org.
-saturnyx: # https://github.com/saturnyx/saturnyx.github.io
-  ttl: 600
-  type: CNAME
-  value: saturnyx.github.io.
 sayhan: # portfolio and other apps?
 - ttl: 600
   type: CNAME
