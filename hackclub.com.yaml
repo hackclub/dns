@@ -4779,12 +4779,6 @@ rival: # kartikey@hackclub.com
 ro:
   type: CNAME
   value: cname.vercel-dns.com.
-rosetta: # nathan@hackclub.com
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 roulette:
   type: CNAME
   value: 4462cee93ccd9807.vercel-dns-016.com.
