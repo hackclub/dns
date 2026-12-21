@@ -5146,12 +5146,12 @@ sidequests:
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
-siege:
-  octodns:
+siege: # olive@hackclub.com
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 sierra: # lola@hackclub.com
   octodns:
     cloudflare:
