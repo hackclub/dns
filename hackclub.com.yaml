@@ -4032,6 +4032,12 @@ onion: # brendan@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+opal: # aarav@hackclub.com U07UK4S94KC
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 openai-business-profile: # leo@hackclub.com
 - type: TXT
   value: openai-business-profile=iBtSclTDIPjWbyWJmor7aDPRTai0ZFsinCXXmJn00-A
