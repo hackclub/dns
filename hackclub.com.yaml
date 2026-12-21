@@ -2440,12 +2440,6 @@ grub: # echo@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-guides: # reem@hackclub.com U06U80G86H1
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 gwas:
   type: CNAME
   value: competent-yonath-7f9d16.netlify.app.
