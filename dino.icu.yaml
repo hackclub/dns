@@ -640,10 +640,6 @@ fokus: # https://github.com/leecheeyong/fokus
   ttl: 600
   type: CNAME
   value: leecheeyong.github.io.
-foodshuffle: #scrapyard seattle team foodshuffle project
-- ttl: 600
-  type: A
-  value: 161.35.238.105
 fr: #dwait.pandhi@gmail.com Dwait Pandhi
 - ttl: 600
   type: A
