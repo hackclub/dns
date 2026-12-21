@@ -1407,6 +1407,12 @@ convert: # @msw max@hackclub.com — migrated to Orchard
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+b.convert: # echo@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 coolify-conductor:
 - octodns:
     cloudflare:
