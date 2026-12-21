@@ -4008,12 +4008,6 @@ oasis:
 odyssey:
 - type: CNAME
   value: cname.vercel-dns.com.
-offtrack: # emmaborghi@hackclub.com U078DFX40A2
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: b.selfhosted.hackclub.com.
 olympics:
 - type: CNAME
   value: e65532a7e0d6bba4.vercel-dns-016.com.
