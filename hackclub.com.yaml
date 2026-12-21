@@ -725,7 +725,7 @@ beast: #euan@hackclub.com
     cloudflare:
       proxied: true
   type: CNAME
-  value: b.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 beat: #alexvd@hackclub.com
 - octodns:
     cloudflare:
