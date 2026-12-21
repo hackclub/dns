@@ -1412,10 +1412,6 @@ sammugames: # singhalshamaksh@gmail.com — https://github.com/sammugames/sammu_
 - ttl: 600
   type: CNAME
   value: sammugames.dpdns.org.
-saturnyx: # https://github.com/saturnyx/saturnyx.github.io
-  ttl: 600
-  type: CNAME
-  value: saturnyx.github.io.
 sayhan: # portfolio and other apps?
 - ttl: 600
   type: CNAME
