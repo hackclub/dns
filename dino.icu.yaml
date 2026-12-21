@@ -1166,10 +1166,6 @@ node:
 noomo: # robin17.brams@outlook.com U0BQF6EGX0V
 - type: CNAME
   value: cname.vercel-dns.com.
-normie: # normie
-  ttl: 600
-  type: CNAME
-  value: normie.cc.
 null: # helioleles@comcast.net Helio Leles (OCI Instance)
 - ttl: 600
   type: A
