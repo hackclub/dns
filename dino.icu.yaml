@@ -1100,10 +1100,6 @@ motivation:
   ttl: 600
   type: CNAME
   value: maxwofford.github.io.
-mthlpbs:
-- ttl: 600
-  type: CNAME
-  value: mthlpbs.github.io.
 mutate: # Pookstir U095D212WC8
 - ttl: 600
   type: CNAME
