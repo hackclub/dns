@@ -4764,12 +4764,12 @@ ro:
 roulette:
   type: CNAME
   value: 4462cee93ccd9807.vercel-dns-016.com.
-rpg:
+rpg: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 rsend: # echo@hackclub.com
 - type: CNAME
   value: rsend.forge.rmta.net
