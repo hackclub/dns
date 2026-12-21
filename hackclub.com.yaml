@@ -5257,12 +5257,12 @@ slorp: # U07BLJ1MBEE
       proxied: true
   type: CNAME
   value: a.selfhosted.hackclub.com.
-slushies:
+slushies: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 smchs:
   type: CNAME
   value: smchs-hack-club.github.io.
