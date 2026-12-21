@@ -995,10 +995,6 @@ lookout-stage: # anson@hackclub.com
   ttl: 600
   type: A
   value: 96.9.228.153
-low-ping: # roblox low ping finder site thingy; by https://github.com/lem6ns
-  ttl: 600
-  type: CNAME
-  value: lem6ns.github.io.
 lyon:
   ttl: 600
   type: CNAME
