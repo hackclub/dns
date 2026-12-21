@@ -3174,12 +3174,12 @@ coolify.tier3.infra: # nora@hackclub.com U06QK6AG3RD
 sideboard.tier3.infra:
   type: CNAME
   value: coolify.tier3.infra.hackclub.com.
-inkling:
-  octodns:
+inkling: # echo@hackclub.com
+- octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 insertcoin: # gblackburn088@gmail.com
   type: CNAME
   octodns:
