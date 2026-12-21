@@ -1786,6 +1786,9 @@ xdvd: # U0A255XDA9H
   values:
   - fns1.42.pl.
   - fns2.42.pl.
+xmas: # jacob.navaratne@outlook.com // @macaroni // U0AEYDUCLKF
+- type: CNAME
+  value: orchard.willkitch.me.
 yahri-staging: # anson@hackclub.com
 - ttl: 600
   type: A
