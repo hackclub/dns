@@ -865,6 +865,12 @@ braize: # jenny@hackclub.com
 branch:
 - type: CNAME
   value: 7f6ac627cb1e65e3.vercel-dns-017.com.
+breach: # aarav@hackclub.com U07UK4S94KC
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 breadboard: # tanishq@hackclub.comU08R4Q9H8EB
   type: CNAME
   octodns:
