@@ -3006,12 +3006,6 @@ hindsight: # mixidmb@gmail.com U0BCMFRN00N / euan@hackclub.com U06T30DNB3L
 hivemind:
   type: CNAME
   value: hackclub.github.io.
-homelab: # manitej@hackclub.com
-  octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 horizon:
   type: CNAME
   value: 84055516a4e35820.vercel-dns-016.com.
