@@ -4645,15 +4645,18 @@ reship: # barnav@hackclub.com U08RVF1BAN4
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-resolution: # dhamari@hackclub.com // jenin@hackclub.com
-- type: A
-  value: 216.150.1.1   # Vercel
+resolution: # jenin@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: A
+  value: 46.225.195.181
 - ttl: 3600
   type: TXT
   values:
   - google-site-verification=fvT04G2tlITazXw_z2QacCdWWVNfddzipI5jPUjhDH8
   - google-gws-recovery-domain-verification=66706742
-  - v=spf1 include:_spf.google.com ~all
+  - "v=spf1 include:_spf.google.com ~all"
 - ttl: 3600
   type: MX
   values:
