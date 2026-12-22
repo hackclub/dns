@@ -3483,14 +3483,8 @@ lockin:
   octodns:
     cloudflare:
       proxied: true
-  type: A
-  value: 5.161.100.52
-signalling.lockin:
-  octodns:
-    cloudflare:
-      proxied: true
-  type: A
-  value: 5.161.100.52
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 lonestar:
   type: CNAME
   value: 421ee9e7c0d8497a.vercel-dns-016.com.
