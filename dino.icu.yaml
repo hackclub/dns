@@ -1581,6 +1581,9 @@ throttleup: # Github: NoIwantyourcode slack: U0A269NG76F
   ttl: 600
   type: A
   value: 216.198.79.1
+tim: # bency.tim@gmail.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 timetable: # devansh.awat@gmail.com https://github.com/Devansh-awat
 - ttl: 600
   type: A
