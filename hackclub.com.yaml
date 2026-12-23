@@ -3725,12 +3725,6 @@ midi:
 midnight: # echo@hackclub.com
 - type: CNAME
   value: d96c50e1fa7e0907.vercel-dns-013.com.
-mihitown: # mihir@hackclub.com U05PRRU5GSJ
-- octodns:
-    cloudflare:
-      proxied: true
-  type: A
-  value: 141.148.195.78
 milkyway: # echo@hackclub.com
 - octodns:
     cloudflare:
