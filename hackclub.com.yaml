@@ -4438,6 +4438,12 @@ printlegion:
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+prizepool: # archer@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 professorbloom:
   octodns:
     cloudflare:
