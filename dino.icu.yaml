@@ -899,22 +899,10 @@ _cf-custom-hostname.knockoff: # mail@ketrax.ovh
 - ttl: 600
   type: TXT
   value: 222225fa-6cfb-4e40-9cc9-23f1d83b8765
-krish: # @krishstwt
-  ttl: 600
-  type: NS
-  values:
-  - ns1.vercel-dns.com.
-  - ns2.vercel-dns.com.
 krishnan: # @krishnans2006
 - ttl: 600
   type: A
   value: 150.136.13.65
-krishstwt: # @krishstwt
-  ttl: 600
-  type: NS
-  values:
-  - ns1.vercel-dns.com.
-  - ns2.vercel-dns.com.
 kunal: # kunal
   ttl: 600
   type: NS
