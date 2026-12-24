@@ -601,7 +601,7 @@ fanout: # Eternal on slack (Slack ID: U09H9PLB6E7)
   value: eofreternal.github.io.
 feast: # U0C2LMKAT0D
 - type: CNAME
-  value: cname.vercel-dns.com.
+  value: chazlynnlove.github.io.
 featuretracker:
   ttl: 600
   type: CNAME
