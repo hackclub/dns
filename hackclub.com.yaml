@@ -4826,12 +4826,12 @@ science: # mahad@hackclub.com U059VC0UDEU
       proxied: true
   type: CNAME
   value: b.selfhosted.hackclub.com.
-scrapbook:
+scrapbook: # echo@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 embed.scrapbook:
   type: CNAME
   value: e60521d22decaf31.vercel-dns-016.com.
