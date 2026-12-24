@@ -3345,6 +3345,9 @@ api.jumbotron: # lynn89sudo@gmail.com
 jumpstart: #estella@hackclub.com U06UYA4AH6F
 - type: CNAME
   value: cname.vercel-dns.com.
+clubs.jumpstart: # freddie@hackclub.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 daydream.jumpstart: # estella@hackclub.com U06UYA4AH6F
 - type: CNAME
   value: themagicfrog.github.io.
