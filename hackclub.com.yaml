@@ -4197,6 +4197,24 @@ party: # maaren@ssoggy.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+join.party: # maaren@ssoggy.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
+play.party: # maaren@ssoggy.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
+relay.party: # maaren@ssoggy.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 partypoopers: # echo@hackclub.com
 - octodns:
     cloudflare:
