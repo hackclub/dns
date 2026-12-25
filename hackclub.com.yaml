@@ -441,9 +441,9 @@ apis: # santi@hackclub.com
 apocalypse:
 - type: CNAME
   value: aa060dd312321f2d.vercel-dns-016.com.
-apply:
+apply: # wally@hackclub.com / jared@hackclub.com
   type: CNAME
-  value: 8166b11b0711c97f.vercel-dns-016.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 appzap:
 - octodns:
     cloudflare:
