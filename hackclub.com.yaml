@@ -3423,6 +3423,9 @@ assay.lapse: # anson@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+tv.lapse: # anson@hackclub.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 leaderboard:
   type: CNAME
   value: d504d7ff43570fc2.vercel-dns-016.com.
