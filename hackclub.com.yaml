@@ -4254,6 +4254,12 @@ americas.phantom: # santi@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+beta.phantom: # stelle@hackclub.com U07F6FMJ97U
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 nephthys-plus.phantom: # stelle@hackclub.com U07F6FMJ97U
 - type: CNAME
   octodns:
