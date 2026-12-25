@@ -4847,9 +4847,6 @@ embed.scrapbook:
 network.scrapbook:
   type: CNAME
   value: ddcc5d3ca6fa339d.vercel-dns-016.com.
-scrapbooks:
-  type: CNAME
-  value: keen-brahmagupta-b1f934.netlify.app.
 scrape: # U07VC9705D4
 - octodns:
     cloudflare:
