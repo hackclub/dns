@@ -1796,6 +1796,9 @@ encrypted-share: # zach@hackclub.com
       proxied: true
   type: CNAME
   value: a.limited.selfhosted.hackclub.com.
+endpoint: # freddie@hackclub.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 endpointer:
 - type: CNAME
   value: 793ca34752d16877.vercel-dns-016.com.
