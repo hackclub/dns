@@ -4493,9 +4493,6 @@ prometheus: # echo@hackclub.com
 psn:
 - type: CNAME
   value: psnhackclub.netlify.app.
-server.psn:
-  type: A
-  value: 20.207.195.6
 pullquests: # jared@hackclub.com / lynn@hackclub.com
   type: CNAME
   value: 28f4f262437958ca.vercel-dns-016.com.
