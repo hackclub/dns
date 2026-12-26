@@ -873,6 +873,12 @@ kedvdv: # keithalexandrete@gmail.com
     preference: 20
 - type: TXT
   value: "v=spf1 include:spf.improvmx.com ~all"
+- type: A
+  values:
+  - 185.199.108.153
+  - 185.199.109.153
+  - 185.199.110.153
+  - 185.199.111.153
 _github-pages-challenge-kedvdv.kedvdv: # keithalexandrete@gmail.com
 - type: TXT
   value: 7577bab7dee3adf2e76e30da6c3431
