@@ -2554,9 +2554,6 @@ hackatrack: # sebh@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-hackaway:
-- type: CNAME
-  value: starlit-cascaron-ab17de.netlify.app.
 hackban: # barnav@hackclub U08RVF1BAN4
 - octodns:
     cloudflare:
