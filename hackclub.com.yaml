@@ -925,9 +925,6 @@ bulky: # selena@hackclub.com U06U1CBK589
 bunbougu:
 - type: CNAME
   value: applepieeeeee.github.io.
-byte:
-- type: CNAME
-  value: byteclub.netlify.app.
 bytebeat: # jared@hackclub.com // Iamalive (U0828FYS2UC)
   octodns:
     cloudflare:
