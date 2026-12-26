@@ -925,18 +925,12 @@ bulky: # selena@hackclub.com U06U1CBK589
 bunbougu:
 - type: CNAME
   value: applepieeeeee.github.io.
-byte:
-- type: CNAME
-  value: byteclub.netlify.app.
 bytebeat: # jared@hackclub.com // Iamalive (U0828FYS2UC)
   octodns:
     cloudflare:
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-byteclub:
-- type: CNAME
-  value: 5637f2843e643c1a.vercel-dns-016.com.
 c-li: # brendan@hackclub.com
 - octodns:
     cloudflare:
@@ -2554,9 +2548,6 @@ hackatrack: # sebh@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-hackaway:
-- type: CNAME
-  value: starlit-cascaron-ab17de.netlify.app.
 hackban: # barnav@hackclub U08RVF1BAN4
 - octodns:
     cloudflare:
@@ -4490,12 +4481,6 @@ prometheus: # echo@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-psn:
-- type: CNAME
-  value: psnhackclub.netlify.app.
-server.psn:
-  type: A
-  value: 20.207.195.6
 pullquests: # jared@hackclub.com / lynn@hackclub.com
   type: CNAME
   value: 28f4f262437958ca.vercel-dns-016.com.
