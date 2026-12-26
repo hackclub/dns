@@ -4490,9 +4490,6 @@ prometheus: # echo@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-psn:
-- type: CNAME
-  value: psnhackclub.netlify.app.
 server.psn:
   type: A
   value: 20.207.195.6
