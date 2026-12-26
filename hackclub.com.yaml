@@ -3206,12 +3206,6 @@ outbound.intercom: #alexd@hackclub.com U02CWS020SD
 intranet:
 - type: CNAME
   value: intranet-72n.pages.dev.
-ip:
-- octodns:
-    cloudflare:
-      proxied: true
-  type: A
-  value: 5.161.100.52
 iplace: # ascpixi@hackclub.com U082DPCGPST
 - octodns:
     cloudflare:
