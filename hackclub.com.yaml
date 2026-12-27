@@ -3403,10 +3403,7 @@ lapse: # anson@hackclub.com
 - type: CNAME
   value: cname.vercel-dns.com.
 api.lapse: # ascpixi@hackclub.com U082DPCGPST
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
+- type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
 assay.lapse: # anson@hackclub.com
 - octodns:
