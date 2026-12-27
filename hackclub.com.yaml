@@ -3404,7 +3404,7 @@ lapse: # anson@hackclub.com
   value: cname.vercel-dns.com.
 api.lapse: # ascpixi@hackclub.com U082DPCGPST
 - type: CNAME
-  value: a.ingress.tier2.infra.hackclub.com.
+  value: 1db5539bb3eb2a97.vercel-dns-013.com.
 _acme-challenge.api.lapse: # anson@hackclub.com
 - type: TXT
   value: 2iLmIrYN2Zg63AU69V8HblXyP2HrAOWSCZUytnrdoSA
