@@ -1195,6 +1195,12 @@ class: # johnny@hackclub.com U0AA446NTJA, Orchard project hack-class
       proxied: false
   type: CNAME
   value: 111702de36-bb5254.k.hackclub.dev.
+claude: # barnav@hackclub.com U08RVF1BAN4
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 bag.client:
   type: A
   value: 34.49.72.119
