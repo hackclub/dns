@@ -3405,6 +3405,9 @@ lapse: # anson@hackclub.com
 api.lapse: # ascpixi@hackclub.com U082DPCGPST
 - type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+_acme-challenge.api.lapse: # anson@hackclub.com
+- type: TXT
+  value: 2iLmIrYN2Zg63AU69V8HblXyP2HrAOWSCZUytnrdoSA
 assay.lapse: # anson@hackclub.com
 - octodns:
     cloudflare:
