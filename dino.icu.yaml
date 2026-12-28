@@ -1081,6 +1081,9 @@ monty: # contact via adelinmihai071@gmail.com
 mossy: # U0A3B4R6T9B
 - type: CNAME
   value: mossypersonal-website.netlify.app.
+mothapi: # martin.kratochvil2008@gmail.com
+- type: CNAME
+  value: kratak78.hackclub.app.
 motivation:
   ttl: 600
   type: CNAME
