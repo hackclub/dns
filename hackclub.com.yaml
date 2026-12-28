@@ -5633,12 +5633,6 @@ taiyaki: # julia@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-take-two: # alexren@hackclub.com
-- octodns:
-    cloudflare:
-      proxied: true
-  type: CNAME
-  value: a.selfhosted.hackclub.com.
 tapestry: # kartikey@hackclub.com
 - octodns:
     cloudflare:
