@@ -792,12 +792,12 @@ blare: #U08EUSU38VC liam@hackclub.com
 blossom:
 - type: CNAME
   value: 057c6998a924c2b8.vercel-dns-016.com.
-blot:
+blot: # alexren@hackclub.com
 - octodns:
     cloudflare:
       proxied: true
   type: CNAME
-  value: a.selfhosted.hackclub.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 blr: # mihir@hackclub.com U05PRRU5GSJ
 - type: CNAME
   value: f60eefd7b7a49d2d.vercel-dns-013.com.
