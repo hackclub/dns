@@ -4127,11 +4127,11 @@ outernetwebservices:
   - ns4.he.net.
   - ns5.he.net.
 outpost: # @alexren@hackclub.com
-  type: CNAME
-  octodns:
+- octodns:
     cloudflare:
       proxied: true
-  value: a.selfhosted.hackclub.com.
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 overflow-hidden: # @Olive, U07BN55GN3D
   type: CNAME
   value: feae0968189bef7f.vercel-dns-016.com.
