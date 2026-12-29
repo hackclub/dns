@@ -2470,7 +2470,10 @@ hack-club-videos-db: # zach@hackclub.com
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
 hack-on-track: # alexjhayes101@gmail.com U078KKF3R1Q
-- type: CNAME
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
 hackaccino:
   type: CNAME
