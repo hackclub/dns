@@ -79,6 +79,9 @@ logs:
 pbx:
 - type: AAAA
   value: 2a01:4f9:3081:399c:be24:11ff:fef0:3b81
+raghuram: # raghuram.kanungo@gmail.com, U0BKLPNMBPG
+- type: CNAME
+  value: raghuramcoding.github.io.
 status: # me@cyteon.dev
 - type: A
   value: 65.21.241.32
