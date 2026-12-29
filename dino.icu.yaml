@@ -688,6 +688,9 @@ hackbox: # Aron - U0A3HLREX29
 - ttl: 600
   type: A
   value: 216.198.79.1
+hackclub: # noelgarcianss@gmail.com
+- type: CNAME
+  value: cname.vercel-dns.com.
 hackingturing: # davipizabel@gmail.com
 - ttl: 600
   type: CNAME
