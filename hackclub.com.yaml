@@ -5368,6 +5368,12 @@ stack: # emmaborghi@hackclub.com U078DFX40A2
       proxied: true
   type: CNAME
   value: b.selfhosted.hackclub.com.
+starcity: # cloudglides@proton.me U0A2EKA9FAL
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 stardance: #kartikey@hackclub.com
 - type: A
   value: 5.161.197.219
