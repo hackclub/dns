@@ -6036,6 +6036,12 @@ uplink-parts-sponsorship: # brendan@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+upstream: # estella@hackclub.com U06UYA4AH6F
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 uptime:
 - octodns:
     cloudflare:
