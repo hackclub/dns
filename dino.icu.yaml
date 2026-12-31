@@ -1563,6 +1563,9 @@ subdomain: # Free subdomain generator.
 suky: # balasmario12m@gmail.com
 - type: CNAME
   value: cname.vercel-dns.com.
+sunflowerthomas: # t.man.sunflower@gmail.com U08TD8TPFGT
+- type: CNAME
+  value: sunflowerthomas.xyz.
 sunshine: # kacper@hackclub.com
 - ttl: 600
   type: A
