@@ -5651,7 +5651,19 @@ taiyaki: # julia@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+tamagachi: # tanishq@hackclub.com U08R4Q9H8EB
+- type: CNAME
+  value: cname.vercel-dns.com.
+tamagatchi: # tanishq@hackclub.com U08R4Q9H8EB
+- type: CNAME
+  value: cname.vercel-dns.com.
+tamagochi: # tanishq@hackclub.com U08R4Q9H8EB
+- type: CNAME
+  value: cname.vercel-dns.com.
 tamagotchi: # tanishq@hackclub.com U08R4Q9H8EB / julia@hackclub.com U0943NG73PA
+- type: CNAME
+  value: cname.vercel-dns.com.
+tamogotchi: # tanishq@hackclub.com U08R4Q9H8EB
 - type: CNAME
   value: cname.vercel-dns.com.
 tapestry: # kartikey@hackclub.com
