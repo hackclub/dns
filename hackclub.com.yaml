@@ -435,6 +435,12 @@ api2: # @msw max@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+apify-proxy: # zach@hackclub.com
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 apis: # santi@hackclub.com
 - type: CNAME
   value: cname.vercel-dns.com.
