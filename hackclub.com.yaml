@@ -2259,8 +2259,11 @@ fraser:
   - 185.199.110.153
   - 185.199.111.153
 fraud: # echo@hackclub.com U080A3QP42C
+- octodns:
+    cloudflare:
+      proxied: true
   type: CNAME
-  value: 69e6505e4a79fd43.vercel-dns-016.com.
+  value: a.ingress.tier2.infra.hackclub.com.
 lapse.fraud: # anson@hackclub.com
 - octodns:
     cloudflare:
