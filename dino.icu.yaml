@@ -1220,7 +1220,7 @@ parallax: # g469dr6wdz@privaterelay.appleid.com
   value: "domain-verification=jeremy-d"   # Nest dashboard domain verification
 patchwork: # U0CLVMKJSBE
 - type: CNAME
-  value: cname.vercel-dns.com.
+  value: raspberrypi41gig.tail81d4dd.ts.net.
 paths: # christian U0938MZG8Q6
   ttl: 600
   type: A
