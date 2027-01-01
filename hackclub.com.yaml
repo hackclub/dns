@@ -1578,6 +1578,12 @@ dataset: # sebh@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
+dawn: # U0A2EKA9FAL
+- octodns:
+    cloudflare:
+      proxied: true
+  type: CNAME
+  value: a.ingress.tier2.infra.hackclub.com.
 daydream:
 - type: A
   value: 76.76.21.21
