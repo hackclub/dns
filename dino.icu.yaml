@@ -283,6 +283,9 @@ boxed: # U08PUHSMW4V
   ttl: 600
   type: CNAME
   value: w2.halceon.dev.
+brainrot: # davidmaddie10@gmail.com U0C1FQL0DT3
+- type: CNAME
+  value: brainrot-detector.brainrot-detector.hackclub.app.
 breakout: #by U0823J6HMTP https://github.com/CsibiCsabi
   ttl: 600
   type: CNAME
