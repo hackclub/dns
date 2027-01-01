@@ -498,9 +498,6 @@ webhooks.ari: # santi@hackclub.com
       proxied: true
   type: CNAME
   value: a.ingress.tier2.infra.hackclub.com.
-ztesting.ari: # santi@hackclub.com - all data is still on orchard fyi
-- type: A
-  value: 46.4.11.109
 aria: # mihir@hackclub.com
   type: CNAME
   value: 5d1e98e4990600ac.vercel-dns-013.com.
