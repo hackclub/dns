@@ -5362,6 +5362,9 @@ _mailchannels.spark:
 spatula: # @Angad - U075RTSLDQ8
   type: CNAME
   value: d4244bfd827d3c54.vercel-dns-016.com.
+spellbook: # barnav@hackclub.com U08RVF1BAN4
+- type: CNAME
+  value: cname.vercel-dns.com.
 spotcheck:
 - octodns:
     cloudflare:
