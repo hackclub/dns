@@ -1458,6 +1458,10 @@ shanghai: # manjumusei@gmail.com U0AQMKK8A5U
 - ttl: 600
   type: CNAME
   value: shanghaishadows.hackclub.app.
+shiftsync: # U0828CN2BL4 — https://github.com/BennyGaming635/ShiftSync
+  type: CNAME
+  value: 6062f65401013507.vercel-dns-017.com.
+
 shipathon: # christian U0938MZG8Q6
 - ttl: 600
   type: A
